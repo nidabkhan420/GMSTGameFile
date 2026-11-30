@@ -48,7 +48,7 @@ public sealed class PauseSceneMenu : MonoBehaviour
 
         // Reuse the gameplay EventSystem where available so the additive scene does not
         // introduce a second active EventSystem.
-        EventSystem[] eventSystems = FindObjectsOfType<EventSystem>();
+        EventSystem[] eventSystems = FindObjectsByType<EventSystem>(FindObjectsSortMode.None);
         bool anotherEventSystemExists = false;
         foreach (EventSystem eventSystem in eventSystems)
         {
@@ -80,6 +80,7 @@ public sealed class PauseSceneMenu : MonoBehaviour
         canvas.renderMode = RenderMode.ScreenSpaceOverlay;
         canvas.overrideSorting = true;
         canvas.sortingOrder = 100;
+        canvasObject.GetComponent<GraphicRaycaster>().enabled = false;
 
         CanvasScaler scaler = canvasObject.GetComponent<CanvasScaler>();
         scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
@@ -130,25 +131,33 @@ public sealed class PauseSceneMenu : MonoBehaviour
         fitter.horizontalFit = ContentSizeFitter.FitMode.Unconstrained;
         fitter.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
 
-        Button resumeButton = null;
+        Button[] menuButtons = new Button[6];
         string[] labels = { "Resume", "Save", "Load Save", "Character List", "Settings", "Quit to Main Menu" };
-        foreach (string label in labels)
+        for (int i = 0; i < labels.Length; i++)
         {
-            Button button = CreateButton(buttonList.transform, label);
-            if (label == "Resume")
+            Button button = CreateButton(buttonList.transform, labels[i]);
+            menuButtons[i] = button;
+            if (i == 0)
             {
-                resumeButton = button;
                 button.onClick.AddListener(ResumeGame);
             }
-            else if (label == "Settings")
+            else if (labels[i] == "Settings")
             {
                 button.onClick.AddListener(OpenSettings);
             }
         }
 
+        for (int i = 0; i < menuButtons.Length; i++)
+        {
+            Navigation navigation = new Navigation { mode = Navigation.Mode.Explicit };
+            navigation.selectOnUp = menuButtons[(i + menuButtons.Length - 1) % menuButtons.Length];
+            navigation.selectOnDown = menuButtons[(i + 1) % menuButtons.Length];
+            menuButtons[i].navigation = navigation;
+        }
+
         EventSystem eventSystem = EventSystem.current;
-        if (eventSystem != null && resumeButton != null)
-            eventSystem.SetSelectedGameObject(resumeButton.gameObject);
+        if (eventSystem != null)
+            eventSystem.SetSelectedGameObject(menuButtons[0].gameObject);
     }
 
     private Button CreateButton(Transform parent, string label)
@@ -168,12 +177,12 @@ public sealed class PauseSceneMenu : MonoBehaviour
         button.onClick.AddListener(() => PauseInputRouter.PlaySound(buttonPressSound));
 
         EventTrigger eventTrigger = buttonObject.AddComponent<EventTrigger>();
-        EventTrigger.Entry pointerEnter = new EventTrigger.Entry
+        EventTrigger.Entry selected = new EventTrigger.Entry
         {
-            eventID = EventTriggerType.PointerEnter
+            eventID = EventTriggerType.Select
         };
-        pointerEnter.callback.AddListener(_ => PauseInputRouter.PlaySound(buttonHoverSound));
-        eventTrigger.triggers.Add(pointerEnter);
+        selected.callback.AddListener(_ => PauseInputRouter.PlaySound(buttonHoverSound));
+        eventTrigger.triggers.Add(selected);
 
         LayoutElement layoutElement = buttonObject.GetComponent<LayoutElement>();
         layoutElement.preferredHeight = 68f;
