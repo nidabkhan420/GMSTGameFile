@@ -248,10 +248,6 @@ Anna and Gertrude hug each other {flirt_yuri >= 25:for quite a long time before 
 ...
 +[Continue to next day]
 ->NextScene
-===NextScene===
-~var_reset()
-~scenechange = 2
-->DONE
 =====Youjusthatelesbianyuri===
 ~footsteps_heels = 0
 # speaker:Anna # portrait:portrait1 # layout:left
@@ -263,3 +259,7 @@ Anna and Gertrude hug each other before parting ways.
 ~footsteps_heels = 1
 +[Continue to next day]
 ->NextScene
+===NextScene===
+~var_reset()
+~scenechange = 2
+->DONE

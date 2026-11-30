@@ -1,10 +1,10 @@
 VAR flirt_yuri = 0
 VAR Scandal = 0
 VAR scenechange = 0 //scene #99 will be the ending screen
-VAR likeThurlow = 0
 VAR likeThurloe = 0
 
 //MUSIC
+VAR music = 0
 VAR menu_theme = 0 
 VAR intro_gardenambience = 0 //to play in the intro scene in the garden
 VAR courtroom_theme = 0 //generic courtroom music
@@ -12,7 +12,7 @@ VAR eodjingle = 0 //jingle to play at end of each day
 VAR ending_theme_good = 0
 VAR ending_theme_bad = 0
 VAR chudley_theme = 0
-VAR music = 0
+VAR day4_theme = 0
 
 //SFX
 
@@ -113,7 +113,8 @@ VAR thud = 0
     ~ending_theme_good = 0
     ~ending_theme_bad = 0
     ~chudley_theme = 0
-     ~cough = 0
+    ~day4_theme = 0
+    ~cough = 0
     ~crowdapplause = 0
     ~crowdchatter_loop = 0
     ~crowdgasp = 0

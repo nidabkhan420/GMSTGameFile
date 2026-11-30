@@ -26,11 +26,10 @@ public class ChangeSceneInk : MonoBehaviour
     private void Update()
     {
         if (sceneChanging) return;
-
         int scenechangetrigger = ((Ink.Runtime.IntValue)DialogueManager
             .GetInstance()
             .GetVariableState("scenechange")).value;
-
+        
         if (scenechangetrigger == scenechangenum)
         {
             StartCoroutine(ChangeSceneRoutine());
