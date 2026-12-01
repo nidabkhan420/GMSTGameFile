@@ -15,6 +15,8 @@ After a long night of yearning, a new day finally dawns on England. A Great Nort
 Anna and Gertrude both take a seat at the garden. Gertrude pulls out all her tea supplies and prepares the drinks as Anna cleared her throat to begin...
 +[Let the Court begin!]
 ->Start
++[Skip]->NextScene
++[Skip To End]->QuickEnd
 ===Start===
 { 
     - likeThurloe == 1:
@@ -40,6 +42,7 @@ Elizabeth Chudleigh enters the audience, all eyes focusing on her in her dramati
 +[A dramatic Court follows]
 ~Scandal = Scandal + 10
 ~flirt_yuri = flirt_yuri + 3
+~seenWeather = 1
 ~var_reset_NOMUSIC()
 ->OBJECITONIGFUSDGFUIOHAJKLDJ
 +[A calm Court follows]
@@ -291,7 +294,7 @@ And the two ladies walk off back to their homes, ready to get the night over wit
 ->NextScene
 ===NextScene===
 ~var_reset()
-~scenechange = 3
+~scenechange = 4
 ->DONE
 ===FarestTheeestWellestMySweetSucculentHoneySuckleofaLadySoFineandFareandAlltheInBetweensDontForgetAboutMeNow===
 # speaker:Anna # portrait:portrait1 # layout:left

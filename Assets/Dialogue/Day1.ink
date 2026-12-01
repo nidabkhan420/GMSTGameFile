@@ -13,6 +13,7 @@ Gertude laughs having had her own encoutners with Madame Adingdon...
 # speaker:Anna # portrait:portrait1 # layout:left
 "I am sure you want to hear of the actual trial now...imagine again that you are in that grand hall with all the elegant lords and ladies of England..."
 +[Gertude Nods]->Start
++[Skip]->NextScene
 ===Start===
 # speaker:Clerk # portrait:portrait8 # layout:right
 ~crowdrising = 1
@@ -246,7 +247,6 @@ Gertrude looks up at the twinkling of stars. Their talk had gone on for quite a 
 ~footsteps_heels = 1
 Anna and Gertrude hug each other {flirt_yuri >= 25:for quite a long time before parting ways, their hands lingering on each other as the began walking away.}{flirt_yuri < 20:before walking away.}
 ...
-+[Continue to next day]
 ->NextScene
 =====Youjusthatelesbianyuri===
 ~footsteps_heels = 0
@@ -261,5 +261,5 @@ Anna and Gertrude hug each other before parting ways.
 ->NextScene
 ===NextScene===
 ~var_reset()
-~scenechange = 2
+~scenechange = 3
 ->DONE

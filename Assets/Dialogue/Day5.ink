@@ -164,7 +164,7 @@ The court grows increasingly tense. Elizabeth realizes that the peers may not be
 Elizabeth raises her voice, gestures dramatically, and breaks into an emotional outburst. The courtroom becomes chaotic as spectators react to her behavior. 
 ~crowdchatter_loop = 1 
 ~Scandal = Scandal + 4
-~Outburst = true
+~Outburst = Outburst + 1
 +[continue] -> court6
 ==Zen==
 Elizabeth takes a deep breath as tears begin to flow down her cheeks. It seems she has more to say but is biting her tongue
@@ -185,7 +185,7 @@ Another Woman in the Audience: Exactly! She performs when it benefits her, and n
 # speaker:Anna # portrait:portrait1 # layout:left
 "It shocks me that women can be so entertained by the suffering of another woman. Have we become so eager to judge one another?" 
 # speaker:Narrator # portrait:portrait0 # layout:left
-{Outburst == true:
+{Outburst == 1:
 Elizabeth’s outburst interrupts the courtroom. Anna Larpent is disturbed by the spectators’ reaction, while other women dismiss Elizabeth’s distress as an act. Her emotional display does not change the evidence, and the peers prepare to deliver their verdict. 
 - else: 
  The peers prepare to deliver their verdict. 

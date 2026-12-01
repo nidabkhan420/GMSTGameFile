@@ -3,7 +3,7 @@ INCLUDE globals.ink
 ===Introduction===
 #speaker:Narrator # portrait:portrait0 # layout:right
 ~intro_gardenambience = 1
-Welcome to <u><b><i>"From Noble Love"</i></b></u>, a retelling of the most scandalous trial of 1700s London and English high society...the bigamy trial of Elizabeth Cudleigh...
+Welcome to <u><b><i>"From Noble Love</i></b></u>, a retelling of the most scandalous trial of 1700s London and English high society...the bigamy trial of Elizabeth Chudleigh...
 The trial investigated her marriages to two English nobles, the validity of the second marriage and the supposed annulment of the first, and how all this was brought about by the disinherited Evelyn Meadows who sought to prove bigamy in order to claim what he thought was his rightful inheritance.
 This digital story is inspired by young 18-year-old Anna Larpent’s letters, a witness from the box seats in the courtroom at the time, and aims to give the perspective of one of the thousands of people who managed to get tickets for this must see event of 1776 London.
 Anna in her own words in a letter to her friend Gertrude explained how the events of this trial captured her imagination writing:...
@@ -26,7 +26,7 @@ Anna hears a voice calling out to her, so sweet, like honeysuckle. Her head whip
 "Oh goodness! Gertrude! My dear friend, it’s been so long!"
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "I know! My travels across the British Isles have left me wanting my dear friend’s presence! I’ve heard from the grapevine that of this scandal in London that took place and you, darling, were there present to see it all revealed!" 
-"Please tell me all you saw! Was Elizabeth...THE Elizabet...who was once the maid of honor of Augusta the Princess of Wales really..."
+"Please tell me all you saw! Was Elizabeth...THE Elizabeth...who was once the maid of honor of Augusta the Princess of Wales really..."
 Gertrude leans in and begins speaking in hushed tone with emphasis...
 "<i><b>...really married to two men and became BOTH the Duchess of Kingston AND Countess of Bristol!!</i></b>"... Anna makes eye contact with Gertrude and a knowing smirk grows on her face...
 "I must admit that I am most curious my dear Anna!"
@@ -66,12 +66,16 @@ Taking a breath Anna composes hereself and looks to Gertrude and embraces her ha
 "You could feel the anticipation in the room as the trial started...all 36 of us with Lady Bathurst in her box fixated on the door as it opened and the procession commenced!"
 "And so it began, for this was the first day of the trial for when the Duchess of Kingston was tried for Bigamy, April the 15th, the 16th year of the reign of our sovereign King George III, at about eleven in the morning, the procession entered..."
 "Gerty, you must suppose yourself with me in the Hall, imagine it! The procession 'twas an elegant sight indeed! First came the Lord High Steward with 20 gentlemen walking two by two and nor was it an unpleasing sight to see a number of these who we pretty, genteel, and well dressed young men..."
+#speaker:Narrator # portrait:portrait0 # layout:right
 Gertude raises her eyebrows at Anna...
+#speaker:Anna Larpent # portrait:portrait1 # layout:left
 "Then came the Clerks of the council...Soon followed by the Masters in chancery two by two in their gowns and bands!"
 "Then came the Judges in their lavish scarlett robes and caps!"
 "The Bishops came next, which I must say that their robes are very ungraceful...and to be honest...being mostly old men I cannot say I was charmed by any of their lordships!"
+#speaker:Narrator # portrait:portrait0 # layout:right
 Gertude almost spits out her tea to laugh...
-"Then came those of the highest order...walking alone, as he is a Prince of hte Blood, with his train borne, was the Duke of Cumberland followed by his herolds dressed for the ceremony in elegant robes with the coat of arms of England..."
+#speaker:Anna Larpent # portrait:portrait1 # layout:left
+"Then came those of the highest order...walking alone, as he is a Prince of the Blood, with his train borne, was the Duke of Cumberland followed by his herolds dressed for the ceremony in elegant robes with the coat of arms of England..."
 "Once the procession was seated, silence draped the hall and the herold announced in a booming voice calling Elizabeth in saying "We call the prisoner into the court...Elizabeth, calling yourself Duchess Dowager of Kingston to stand for your judgement!"
 "Finally came Elizabeth Chudleigh with her three ladies, all in black gowns. Elizabeth herself in a fine black silk dress with not a speck of white discerned!"
 "Elizabeth wore a long black hood which fell on her shoulders exactly as the headdress of Mary Queen  of Scots in the old pictures along with black gloves and a black fan!"
@@ -87,5 +91,6 @@ Gertude almost spits out her tea to laugh...
 ->NextScene
 ===NextScene===
 ~var_reset()
-~scenechange = 1
+~scenechange = 2
+ 
 ->DONE
