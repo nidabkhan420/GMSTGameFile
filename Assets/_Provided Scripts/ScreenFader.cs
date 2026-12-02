@@ -9,6 +9,8 @@ public class ScreenFader : MonoBehaviour
     [SerializeField] private float fadeDuration = 0.5f; // Default fade duration for both in and out
     private bool isFading = false;
 
+    private static bool hasFaded = false;
+
     private void Awake()
     {
         if (fadeImage == null)
@@ -19,7 +21,10 @@ public class ScreenFader : MonoBehaviour
         // Ensure the fadeImage starts fully black and visible at scene load
         if (fadeImage != null)
         {
-            fadeImage.gameObject.SetActive(true);
+            if (!hasFaded)
+            {
+                fadeImage.gameObject.SetActive(true);
+            }
             fadeImage.color = new Color(0, 0, 0, 1);
         }
 
@@ -37,8 +42,9 @@ public class ScreenFader : MonoBehaviour
         Debug.Log($"ScreenFader: Scene '{scene.name}' loaded, starting fade-in.");
 
         // Trigger fade-in only after the scene has loaded, with a custom duration (e.g., 10f)
-        if (!isFading)
+        if (!isFading && !hasFaded)
         {
+            hasFaded = true;
             StartCoroutine(FadeIn(5f));  // Custom duration on scene load
         }
     }
