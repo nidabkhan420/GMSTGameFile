@@ -18,12 +18,26 @@ public sealed class PauseSceneMenu : MonoBehaviour
 
     private const string PauseSceneName = "Pause";
     private const string SettingsSceneName = "Settings";
+    private const string MainMenuSceneName = "MainMenu";
+
+    private static PauseSceneMenu instance;
+    private Canvas pauseMenuCanvas;
+    private Button settingsButton;
+    private EventSystem gameplayEventSystem;
+    private bool settingsOpenedFromPause;
 
     private void Awake()
     {
+        instance = this;
         Time.timeScale = 0f;
         PauseManager.paused = true;
         PreparePauseScene();
+    }
+
+    private void OnDestroy()
+    {
+        if (instance == this)
+            instance = null;
     }
 
     private void Start()
@@ -77,6 +91,7 @@ public sealed class PauseSceneMenu : MonoBehaviour
         canvasObject.transform.SetParent(transform, false);
 
         Canvas canvas = canvasObject.GetComponent<Canvas>();
+        pauseMenuCanvas = canvas;
         canvas.renderMode = RenderMode.ScreenSpaceOverlay;
         canvas.overrideSorting = true;
         canvas.sortingOrder = 100;
@@ -98,7 +113,7 @@ public sealed class PauseSceneMenu : MonoBehaviour
         titleRect.anchorMin = new Vector2(0.5f, 0.5f);
         titleRect.anchorMax = new Vector2(0.5f, 0.5f);
         titleRect.pivot = new Vector2(0.5f, 0.5f);
-        titleRect.anchoredPosition = new Vector2(0f, 290f);
+        titleRect.anchoredPosition = new Vector2(0f, 390f);
         titleRect.sizeDelta = new Vector2(700f, 80f);
 
         TextMeshProUGUI title = titleObject.GetComponent<TextMeshProUGUI>();
@@ -116,8 +131,8 @@ public sealed class PauseSceneMenu : MonoBehaviour
         listRect.anchorMin = new Vector2(0.5f, 0.5f);
         listRect.anchorMax = new Vector2(0.5f, 0.5f);
         listRect.pivot = new Vector2(0.5f, 0.5f);
-        listRect.anchoredPosition = new Vector2(0f, -35f);
-        listRect.sizeDelta = new Vector2(460f, 0f);
+        listRect.anchoredPosition = new Vector2(0f, -80f);
+        listRect.sizeDelta = new Vector2(350f, 0f);
 
         VerticalLayoutGroup layout = buttonList.GetComponent<VerticalLayoutGroup>();
         layout.spacing = 10f;
@@ -131,33 +146,40 @@ public sealed class PauseSceneMenu : MonoBehaviour
         fitter.horizontalFit = ContentSizeFitter.FitMode.Unconstrained;
         fitter.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
 
-        Button[] menuButtons = new Button[6];
+        Button firstButton = null;
         string[] labels = { "Resume", "Save", "Load Save", "Character List", "Settings", "Quit to Main Menu" };
         for (int i = 0; i < labels.Length; i++)
         {
             Button button = CreateButton(buttonList.transform, labels[i]);
-            menuButtons[i] = button;
             if (i == 0)
             {
+                firstButton = button;
                 button.onClick.AddListener(ResumeGame);
             }
             else if (labels[i] == "Settings")
             {
+                settingsButton = button;
                 button.onClick.AddListener(OpenSettings);
+            }
+            else if (labels[i] == "Load Save")
+            {
+                button.onClick.AddListener(OpenLoadSaves);
+            }
+            else if (labels[i] == "Save")
+            {
+                button.onClick.AddListener(SaveCurrentGame);
+            }
+            else if (labels[i] == "Quit to Main Menu")
+            {
+                button.onClick.AddListener(ReturnToMainMenu);
             }
         }
 
-        for (int i = 0; i < menuButtons.Length; i++)
+        if (firstButton != null)
         {
-            Navigation navigation = new Navigation { mode = Navigation.Mode.Explicit };
-            navigation.selectOnUp = menuButtons[(i + menuButtons.Length - 1) % menuButtons.Length];
-            navigation.selectOnDown = menuButtons[(i + 1) % menuButtons.Length];
-            menuButtons[i].navigation = navigation;
+            gameplayEventSystem = EventSystem.current;
+            firstButton.Select();
         }
-
-        EventSystem eventSystem = EventSystem.current;
-        if (eventSystem != null)
-            eventSystem.SetSelectedGameObject(menuButtons[0].gameObject);
     }
 
     private Button CreateButton(Transform parent, string label)
@@ -174,6 +196,15 @@ public sealed class PauseSceneMenu : MonoBehaviour
         Button button = buttonObject.GetComponent<Button>();
         button.targetGraphic = image;
         button.navigation = new Navigation { mode = Navigation.Mode.Automatic };
+        ColorBlock colors = button.colors;
+        colors.normalColor = new Color(0.93333334f, 0.87058824f, 0.84313726f, 0.78431374f);
+        colors.highlightedColor = new Color(0.972549f, 0.7411765f, 0.37254903f, 1f);
+        colors.pressedColor = new Color(0.6509804f, 0.43137255f, 0.15294118f, 0.5882353f);
+        colors.selectedColor = new Color(0.74509805f, 0.64705884f, 0.9529412f, 1f);
+        colors.disabledColor = new Color(0.3490566f, 0.34137297f, 0.34137297f, 0.5882353f);
+        colors.colorMultiplier = 1f;
+        colors.fadeDuration = 0.1f;
+        button.colors = colors;
         button.onClick.AddListener(() => PauseInputRouter.PlaySound(buttonPressSound));
 
         EventTrigger eventTrigger = buttonObject.AddComponent<EventTrigger>();
@@ -185,8 +216,8 @@ public sealed class PauseSceneMenu : MonoBehaviour
         eventTrigger.triggers.Add(selected);
 
         LayoutElement layoutElement = buttonObject.GetComponent<LayoutElement>();
-        layoutElement.preferredHeight = 68f;
-        layoutElement.minHeight = 68f;
+        layoutElement.preferredHeight = 110f;
+        layoutElement.minHeight = 110f;
 
         GameObject labelObject = new GameObject("Label", typeof(RectTransform), typeof(TextMeshProUGUI));
         labelObject.transform.SetParent(buttonObject.transform, false);
@@ -217,9 +248,104 @@ public sealed class PauseSceneMenu : MonoBehaviour
     private void OpenSettings()
     {
         PauseInputRouter.PlaySound(pauseCloseSound);
+        settingsOpenedFromPause = true;
+        pauseMenuCanvas.enabled = false;
+        AsyncOperation loadOperation = SceneManager.LoadSceneAsync(SettingsSceneName, LoadSceneMode.Additive);
+        loadOperation.completed += _ => PrepareSettingsNavigation();
+    }
+
+    private void PrepareSettingsNavigation()
+    {
+        Scene settingsScene = SceneManager.GetSceneByName(SettingsSceneName);
+        Selectable firstSelectable = null;
+
+        foreach (GameObject root in settingsScene.GetRootGameObjects())
+        {
+            foreach (EventSystem eventSystem in root.GetComponentsInChildren<EventSystem>(true))
+            {
+                if (eventSystem != gameplayEventSystem)
+                    eventSystem.enabled = false;
+            }
+
+            foreach (Selectable selectable in root.GetComponentsInChildren<Selectable>(true))
+            {
+                if (!selectable.isActiveAndEnabled || !selectable.IsInteractable())
+                    continue;
+
+                if (firstSelectable == null)
+                    firstSelectable = selectable;
+
+                if (selectable.gameObject.name == "MusicSlider")
+                {
+                    firstSelectable = selectable;
+                    break;
+                }
+            }
+        }
+
+        if (gameplayEventSystem != null && firstSelectable != null)
+            gameplayEventSystem.SetSelectedGameObject(firstSelectable.gameObject);
+    }
+
+    private void OpenLoadSaves()
+    {
+        PauseInputRouter.PlaySound(pauseCloseSound);
         Time.timeScale = 1f;
         PauseManager.paused = false;
-        SceneManager.LoadScene(SettingsSceneName, LoadSceneMode.Single);
+        MainMenu.OpenLoadSavesOnNextStart();
+        SceneManager.LoadScene(MainMenuSceneName, LoadSceneMode.Single);
+    }
+
+    private void SaveCurrentGame()
+    {
+        if (DataPersistenceManager.instance == null)
+        {
+            Debug.LogError("Cannot save from the pause menu because DataPersistenceManager is unavailable.");
+            return;
+        }
+
+        DataPersistenceManager.instance.SaveGame();
+    }
+
+    private void ReturnToMainMenu()
+    {
+        PauseInputRouter.PlaySound(pauseCloseSound);
+        Time.timeScale = 1f;
+        PauseManager.paused = false;
+        SceneManager.LoadScene(MainMenuSceneName, LoadSceneMode.Single);
+    }
+
+    public static bool ReturnFromSettingsToPause()
+    {
+        if (instance == null || !instance.settingsOpenedFromPause)
+            return false;
+
+        instance.settingsOpenedFromPause = false;
+        Time.timeScale = 0f;
+        PauseManager.paused = true;
+        instance.pauseMenuCanvas.enabled = true;
+
+        Scene settingsScene = SceneManager.GetSceneByName(SettingsSceneName);
+        if (settingsScene.isLoaded)
+        {
+            foreach (GameObject root in settingsScene.GetRootGameObjects())
+            {
+                foreach (EventSystem eventSystem in root.GetComponentsInChildren<EventSystem>(true))
+                    eventSystem.enabled = false;
+            }
+
+            SceneManager.UnloadSceneAsync(SettingsSceneName);
+        }
+
+        if (instance.gameplayEventSystem != null)
+        {
+            instance.gameplayEventSystem.enabled = true;
+            if (instance.settingsButton != null)
+                instance.gameplayEventSystem.SetSelectedGameObject(instance.settingsButton.gameObject);
+        }
+
+        PauseInputRouter.PlaySound(instance.pauseOpenSound);
+        return true;
     }
 
     private static void StretchToParent(RectTransform rectTransform)

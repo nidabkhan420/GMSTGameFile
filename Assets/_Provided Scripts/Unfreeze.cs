@@ -35,6 +35,9 @@ public class Unfreeze : MonoBehaviour
 
     private void UnfreezeTime()
     {
+        if (SceneManager.GetActiveScene() != gameObject.scene)
+            return;
+
         // Only unfreeze if it is currently frozen
         if (Time.timeScale == 0)
         {

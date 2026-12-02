@@ -7,6 +7,8 @@ using UnityEngine.UI;
 
 public class MainMenu : Menu
 {
+    private static bool openLoadSavesOnNextStart;
+
     [Header("Menu Navigation")]
     [SerializeField] private SaveSlotsMenu saveSlotsMenu;
 
@@ -21,6 +23,18 @@ public class MainMenu : Menu
         DisableButtonsDependingOnData();
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
+
+        if (openLoadSavesOnNextStart)
+        {
+            openLoadSavesOnNextStart = false;
+            saveSlotsMenu.ActivateMenu(true);
+            DeactivateMenu();
+        }
+    }
+
+    public static void OpenLoadSavesOnNextStart()
+    {
+        openLoadSavesOnNextStart = true;
     }
 
     private void DisableButtonsDependingOnData()

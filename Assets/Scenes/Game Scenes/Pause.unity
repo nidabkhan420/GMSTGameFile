@@ -857,7 +857,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d0bd47d906e48998e7e27d986c2b906, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  buttonBackground: {fileID: 6700916742771646357, guid: 113305aadb150e242bf427b9b2b76090, type: 3}
+  buttonBackground: {fileID: 6700916742771646357, guid: afe705966ca8bd543b4c7d03973cac14, type: 3}
   buttonHoverSound: {fileID: 8300000, guid: b481d4aa3229c384893f7cb492b413d7, type: 3}
   buttonPressSound: {fileID: 8300000, guid: a07b7ce4f0263f44785bc31f85762ed5, type: 3}
   pauseOpenSound: {fileID: 8300000, guid: b39fed8a4b5ef9c418f344933a5fe525, type: 3}
