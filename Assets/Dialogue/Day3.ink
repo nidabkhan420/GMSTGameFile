@@ -31,22 +31,21 @@ Gertrude nods while placing her cup down.
 ~intro_gardenambience = 0
 ~courtroom_theme = 1
 ->TimetoCourt
-+[Skip]->NextScene
 =====TimetoCourt====
 # speaker:Lord Bathurst # portrait:portrait4 # layout:Right
 "Mr. Wallace, you may proceed."
 ~Scandal = Scandal+8
 # speaker:Anna # portrait:portrait1 # layout:Left
 "And begin he did. He had such a bad cause, my dear. That Wallace sifted every word to be urged for his side. Casting away as much as possible the material pointed arguments & dwell on trifles which he twisted about as well as he could."
-# speaker:Mr. Wallace # portrait:portrait8 # layout:Right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:Right
 "Ladies and Gents of the courtroom, we all vaguely know how these proceedings work by now. The court assembles and doctors, judgesm and all kinds of smart alecks come by to give their two cents!"
 ~crowdlaugh = 1
-# speaker:Mr. Wallace # portrait:portrait8 # layout:Right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:Right
 "They all proceed to resonate with you all, pour flattery into your ears. In order to convince thee that they are the ones' who are in the Right!"
 "Please, all present, imagine this with me."
 "On board to the West Indies, a common sailor was embezzled out of his wage. Not just this, but..."
 {Scandal <= 20:
-# speaker:Mr. Wallace # portrait:portrait8 # layout:Right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:Right
 "...The commissioners of the Highways... first Law... Table....."
 {flirt_yuri >= 30:
 # speaker:Anna # portrait:portrait1 # layout:Left
@@ -68,7 +67,7 @@ I know. His speech did not convince me either, nor did it interest me. I promise
 }
 }
 {Scandal > 20:
-# speaker:Mr. Wallace # portrait:portrait8 # layout:Right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:Right
 "The commissioners of the Highways have also seen their course of scandal, in the manner of which they conduct themselves!"
 "My Lords, I have no doubt some time hence to see my learned friend, Mr. Thurloe, raised by his uncommon abilities to the first Law posts in this kingdom.
 +[Wallace hounds on Thurloe]
@@ -78,7 +77,7 @@ I know. His speech did not convince me either, nor did it interest me. I promise
 ->Reiterate
 }
 ====MLM===
-# speaker:Mr. Wallace # portrait:portrait8 # layout:Right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:Right
 "Then I hope it will never be reproached that he Left a cause undecided from indolence; or because his friends expected him at Table; or that for the sake of future repose he submitted to the present dispatch of buisness."
 # speaker:Gertrude # portrait:portrait2 # layout:Right
 "So much talk, yet I feel as if so little has been said..."
@@ -87,10 +86,10 @@ I know. His speech did not convince me either, nor did it interest me. I promise
 +[Reiterate]
 ->Reiterate
 ====Reiterate===
-# speaker:Mr. Wallace # portrait:portrait8 # layout:Right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:Right
 "I must reiterate that the manner of which this case is being investigated, if we must declare that Lady Elizabeth is guilty, then we should also investigate other manners as well,, I decree that Lord Mansfield be put to trial!"
 ~crowdgasp = 1
-# speaker:Mr. Wallace # portrait:portrait8 # layout:Right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:Right
 "Recollect that Lord Mansfield owes most of, if not <b>all</b>, of his wealth that he possesses to Viner!"
 "And most of the Law your Lordships have paid for and do paid for is for Viner!!"
 ~crowdchatter_loop = 1
@@ -167,12 +166,12 @@ After a long wait, the Judges and Lord Bathurst returned.
 "She knew what she was doing and did not do it based on ignorance or youthful passion!"
 #speaker:Gertrude # portrait:portrait2 # layout:Right
 "Oh my! What an argument!"
-# speaker:Mr. Wallace # portrait:portrait8 # layout:Right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:Right
 "Those are quiet the serious accusations, Mr. Thurlow. Surely, you cannot claim to know the intentions of another person. Mrs. Elizabeth Chudleigh got married after her first marriage ended"
 "and thus, she was not married by the time of her second marriage."
 # speaker:Lord Bathurst # portrait:portrait4 # layout:Right
 "Silence, Mr. Wallace. You shall have your time to speak. I would like to hear Mr. Thurlow."
-# speaker:Mr. Wallace # portrait:portrait8 # layout:Right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:Right
 "Gh.. Yes, your Lordship."
 #speaker:Anna # portrait:portrait1 # layout:Left
 “This is where it gets delectable, my Gertrude!"
@@ -214,7 +213,7 @@ The audience was relatively silent. A couple coughs scattered about.
 "But... Huh... Well that stings, don't it?"
 # speaker:Narrator # portrait:portrait0 # layout:Left
 Elizabeth Chudleigh sighed a sigh of relief and Mr. Wallace was beaming.
-# speaker:Mr. Wallace # portrait:portrait8 # layout:Right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:Right
 "I thank you, your Lordship, for your collective decision to uphold the Ecclesiastical Court's decision."
 # speaker:Clerk # portrait:portrait8 # layout:Right
 "All rise! The court is adjourned."

@@ -15,8 +15,6 @@ After a long night of yearning, a new day finally dawns on England. A Great Nort
 Anna and Gertrude both take a seat at the garden. Gertrude pulls out all her tea supplies and prepares the drinks as Anna cleared her throat to begin...
 +[Let the Court begin!]
 ->Start
-+[Skip]->NextScene
-+[Skip To End]->QuickEnd
 ===Start===
 { 
     - likeThurloe == 1:
@@ -56,7 +54,7 @@ Elizabeth Chudleigh enters the audience, all eyes focusing on her in her dramati
 "Oh my... it just keeps getting better, my dearest Anna!”
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 "Allow me to start by saying that Lady Elizabeth is NOT a married woman. She was known to deceive her previous-"
-# speaker:Mr. Wallace # portrait:portrait8 # layout:right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:right
 "We have said that the Ecclesiastical Court had already settled the matter of Elizabeth's marriage!"
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 "I say, it would do you well, Mr. Wallace, to show respect to those who are talking!"
@@ -64,7 +62,7 @@ Elizabeth Chudleigh enters the audience, all eyes focusing on her in her dramati
 The audience's breath was held as the two men started a back and forth.
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 "Many nobles know that Lady Elizabeth was known to deceive her previous marriages and thus it is to no surprise to believe that she's doing the same here!"
-# speaker:Mr. Wallace # portrait:portrait8 # layout:right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:right
 "We need not continue this trial as it would be a waste of the Lords' time. I'm sure that his Lordship respects the decision made by the Ecclesiastical Court, and such should terminate this trial."
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 "That's quite the defensive speech, Mr. Wallace, your confidence stands strong. Though, you speak as if you know his Lordship personally."
@@ -175,13 +173,13 @@ Whispers penetrated the air as the two men bashed the Ecclesiastical Court witho
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 ~crowdgasp = 1
 "Allow me to start by saying that Lady Elizabeth is NOT a married woman. She was known to deceive her previous marriages thus it's to no surprise to believe she's doing the same here."
-# speaker:Mr. Wallace # portrait:portrait8 # layout:right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:right
 "We have said that the Ecclesiastical Court had already settled the matter of Elizabeth's marriage. We do not need to continue the trial because it would be a waste of the Lords' time."
 # speaker:Narrator # portrait:portrait0 # layout:left
 The the crowd whisper to each other in scattered murmurs.
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 "We are not wasting the Lord's time. Bigamy is a serious crime. We cannot dismiss the case because a previous court looked at her marriage."
-# speaker:Mr. Wallace # portrait:portrait8 # layout:right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:right
 "But..."
 # speaker:Lord Bathurst # portrait:portrait4 # layout:right
 "While I understand that Mr. Thurloe has concerns from said court. We must respect the Ecclesiastical Court's decision. However, I do agree that we cannot ignore such serious accusations of Bigamy just because the matter has already been examined."
@@ -328,7 +326,7 @@ The audience was relatively silent. A couple coughs scattered about.
 "But... Huh... Well that stings, don't it?"
 # speaker:Narrator # portrait:portrait0 # layout:left
 Elizabeth Chudleigh sighed a sigh of relief and Mr. Wallace was beaming.
-# speaker:Mr. Wallace # portrait:portrait8 # layout:right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:right
 "I thank you, your Lordship, for your collective decision to uphold the Ecclesiastical Court's decision."
 # speaker:Clerk # portrait:portrait8 # layout:right
 "All rise! The court is adjourned."

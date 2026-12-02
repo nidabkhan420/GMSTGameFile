@@ -13,7 +13,6 @@ Gertude laughs having had her own encoutners with Madame Adingdon...
 # speaker:Anna # portrait:portrait1 # layout:left
 "I am sure you want to hear of the actual trial now...imagine again that you are in that grand hall with all the elegant lords and ladies of England..."
 +[Gertude Nods]->Start
-+[Skip]->NextScene
 ===Start===
 # speaker:Clerk # portrait:portrait8 # layout:right
 ~crowdrising = 1
@@ -145,7 +144,7 @@ Anna recounts to Gertrude in great detail about the proceedings from the Ecclesi
 Anna recounts to Gertrude in minor detail about the proceedings from the Ecclesiastical Court.
 +[Legal Arguments]->Court4
 ====Court4===
-# speaker:Mr. Wallace # portrait:portrait8 # layout:right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:right
 "My Lords, I shall now explain the cause of the adjudication. The Ecclesiastical Court has already made its decision concerning this marriage. If that court has already declared the marriage annulled, then what purpose does this trial serve?"
 "Furthermore, it is impossible to prove that these examinations were even made in the first place."
 "I must further question how my client might claim to be married to multiple men when the supposed husband is... <b><i>deceased</i></b>."
@@ -153,7 +152,7 @@ Anna recounts to Gertrude in minor detail about the proceedings from the Ecclesi
  "Deceased!? Surely you jest!"
 # speaker:Anna # portrait:portrait1 # layout:left
 "I do not, dear Gertrude!! It is true! That Mr. Wallace spoke with confidence!! Though I must say that his manner was quite stiff and unpleasant and he seemed almost certain that his arguments would persuade the court."
-# speaker:Mr. Wallace # portrait:portrait8 # layout:right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:right
 "I remain confident, my Lords, that these arguments will show why this trial should not proceed. The earlier decision cannot simply be ignored, and I trust that this court shall recognize the strength of our position."
 +[Yap about Mr. Wallace]
 ~flirt_yuri = flirt_yuri+1.4
@@ -166,7 +165,7 @@ Anna recounts to Gertrude in minor detail about the proceedings from the Ecclesi
 "Yet, his manner was not at all pleasing to me! His choice of words was good, but his delivery was far from elegant. He makes so many arguments that it is difficult to keep track of them all. O'Gertrude, dear darling, it made my head spin!!"
 +[Head Spinning Dialogue]->Court5
 =====Court5===
-# speaker:Mr. Wallace # portrait:portrait8 # layout:right
+# speaker:Mr. Wallace # portrait:portrait3 # layout:right
 "The question before us is whether this court can disregard the decision already made by the Ecclesiastical Court. I submit that the matter deserves careful consideration before any judgement is reached."
 # speaker:Lord Bathurst # portrait:portrait4 # layout:right
 "The court will hear the remaining arguments."

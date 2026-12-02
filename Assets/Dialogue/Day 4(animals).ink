@@ -19,7 +19,6 @@ Gertrude shakes her head, as though she is waking up.
 ~Scandal = Scandal + 5
 +[Talk about a slight change]->StrangeTeaTime
 ~flirt_yuri = flirt_yuri + 5
-+[Skip]->NextScene
 ===StrangeTeaTime===
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "I do need to mention my deary, but they were unfortunately out of Jeresy tea this morning. All they had was this tea...that I cannot seem to remember the name of?"

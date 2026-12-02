@@ -1,7 +1,6 @@
 INCLUDE globals.ink
 ->Begin
 ==Begin==
-Day 5 — Chapter 5: The Final Verdict 
 //[If flirt-yuri high enough] 
 {flirt_yuri >= 50:
 # speaker:Narrator # portrait:portrait0 # layout:left
@@ -240,4 +239,5 @@ Elizabeth Chudleigh leaves the courtroom guilty, yet largely protected from puni
 # speaker:Narrator # portrait:portrait0 # layout:left
 The trial ends, but the question remains: if justice is meant to be equal, why does rank matter so much? 
 Lights fade. 
+~scenechange = 10
 ->END 
