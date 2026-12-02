@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< Updated upstream
 guid: 0a42e50dd599d6c4a8b503f69c987325
+=======
+guid: 3ab132d070b08dd44aae6572f76ebd98
+>>>>>>> Stashed changes
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}

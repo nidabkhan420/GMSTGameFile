@@ -85,6 +85,7 @@
     <Compile Include="Assets\_Provided Scripts\TeleportTrigger.cs" />
     <Compile Include="Assets\_Provided Scripts\LightSystemManager.cs" />
     <Compile Include="Assets\_Provided Scripts\RoadblockEndSceneCheck.cs" />
+    <Compile Include="Assets\UISounds.cs" />
     <Compile Include="Assets\_Provided Scripts\MapManager.cs" />
     <Compile Include="Assets\_Provided Scripts\Roadblock1.cs" />
     <Compile Include="Assets\_Provided Scripts\ParallaxEffect.cs" />
