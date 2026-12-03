@@ -19,6 +19,48 @@ AudioMixerGroupController:
   m_Mute: 0
   m_Solo: 0
   m_BypassEffects: 0
+--- !u!244 &-6407393626242369795
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: e2f82579b12b48d4e98c493da37ef0f8
+  m_EffectName: SFX Reverb
+  m_MixLevel: 182b0be34ce456f48a260acf596cf94b
+  m_Parameters:
+  - m_ParameterName: Dry Level
+    m_GUID: bf736d362502e774ab085ef048a8a553
+  - m_ParameterName: Room
+    m_GUID: e39422394ea49674b9f8dd0a1d12dbff
+  - m_ParameterName: Room HF
+    m_GUID: fd43eb85586f8394396fc34399db54e1
+  - m_ParameterName: Decay Time
+    m_GUID: 0f9da78ecbb0891459755005d97d5bf8
+  - m_ParameterName: Decay HF Ratio
+    m_GUID: d6121badf8e454347972e0a9872893a8
+  - m_ParameterName: Reflections
+    m_GUID: 08ef54caed1bb854d83b5b8b1a040532
+  - m_ParameterName: Reflect Delay
+    m_GUID: aa5ae54a63706994b80df293471efda9
+  - m_ParameterName: Reverb
+    m_GUID: 0c25dab5552c8c34793d61534d4f4977
+  - m_ParameterName: Reverb Delay
+    m_GUID: 0a20d801609556946ad73847bfa9872d
+  - m_ParameterName: Diffusion
+    m_GUID: 99fb4d17f8513ab40b0529a2671e54ec
+  - m_ParameterName: Density
+    m_GUID: 4be4c6ac1a666674bb88992beeccf378
+  - m_ParameterName: HF Reference
+    m_GUID: c8fac4d94d4a57d468341e4ef0620845
+  - m_ParameterName: Room LF
+    m_GUID: 9ca10406955f843478960911193d035d
+  - m_ParameterName: LF Reference
+    m_GUID: 84fbd35a0f754de45b54d32611f2b5a3
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
 --- !u!244 &-71066232284022878
 AudioMixerEffectController:
   m_ObjectHideFlags: 3
@@ -107,6 +149,7 @@ AudioMixerSnapshotController:
   m_SnapshotID: 22829aa683805a244a298e31ab59bfbd
   m_FloatValues:
     88b18772f00fd2744989f2e60a5df4b9: 0
+    6a8d67b751ef0c74b8b87b86214fb886: 1
   m_TransitionOverrides: {}
 --- !u!243 &103934095796423815
 AudioMixerGroupController:

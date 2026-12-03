@@ -42,7 +42,7 @@
     <UnityVersion>6000.2.2f1</UnityVersion>
   </PropertyGroup>
   <ItemGroup>
-    <Analyzer Include="C:\Users\Mo\.vscode\extensions\visualstudiotoolsforunity.vstuc-1.3.2\Analyzers\Microsoft.Unity.Analyzers.dll" />
+    <Analyzer Include="C:\Users\kekou\.vscode\extensions\visualstudiotoolsforunity.vstuc-1.3.2\Analyzers\Microsoft.Unity.Analyzers.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.2.2f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.SourceGenerators.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.2.2f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.2.2f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
@@ -55,6 +55,7 @@
     <Compile Include="Assets\_Provided Scripts\Dialogue\DialogueVariables.cs" />
     <Compile Include="Assets\_Provided Scripts\Roadblock2.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\EnvMapAnimator.cs" />
+    <Compile Include="Assets\ScandalManager.cs" />
     <Compile Include="Assets\_Provided Scripts\TextboxManager.cs" />
     <Compile Include="Assets\_Provided Scripts\CaravanManager.cs" />
     <Compile Include="Assets\Scenes\Input System\1.5.1\Custom Binding Composite\CustomComposite.cs" />
@@ -84,6 +85,7 @@
     <Compile Include="Assets\_Provided Scripts\TeleportTrigger.cs" />
     <Compile Include="Assets\_Provided Scripts\LightSystemManager.cs" />
     <Compile Include="Assets\_Provided Scripts\RoadblockEndSceneCheck.cs" />
+    <Compile Include="Assets\UISounds.cs" />
     <Compile Include="Assets\_Provided Scripts\MapManager.cs" />
     <Compile Include="Assets\_Provided Scripts\Roadblock1.cs" />
     <Compile Include="Assets\_Provided Scripts\ParallaxEffect.cs" />

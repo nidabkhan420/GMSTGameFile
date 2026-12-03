@@ -2133,7 +2133,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 2147483647
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &570633122
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5593,7 +5593,7 @@ AudioSource:
   m_GameObject: {fileID: 1546269908}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: 103934095796423815, guid: 3abe33a0e3c17c640acdb6a332e0f26a, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 007893b847322cd43b6bf95941639db4, type: 3}
   m_PlayOnAwake: 1

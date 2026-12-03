@@ -15,6 +15,12 @@ public class VolumeSettings : MonoBehaviour, IDataPersistence
     private float musicVolume = 1f;
     private float sfxVolume = 1f;
 
+    public void Start()
+    {
+        SetVolume(musicVolume);
+        SetSFX(sfxVolume);
+    }
+
     public void LoadData(GameData data)
     {
         musicVolume = data.musicVolume;
