@@ -409,7 +409,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 3999489252420511225, guid: 3bb46e6ebf1e52f4c8831aab5ae0b884, type: 3}
+  m_Sprite: {fileID: 3999489252420511225, guid: 64021ed6c89f40f4a989695bbdf1db6c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1036,8 +1036,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.7071068, w: 0.7071068}
   m_LocalPosition: {x: 0.62, y: -3.73, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.17, y: 0.17, z: 0.17}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 997041403}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
@@ -1088,7 +1088,7 @@ SpriteRenderer:
   m_SortingLayerID: 165616099
   m_SortingLayer: 1
   m_SortingOrder: 4
-  m_Sprite: {fileID: -1279281639823943807, guid: 7b9f3391b160fd14db38835e28a27abf, type: 3}
+  m_Sprite: {fileID: -1279281639823943807, guid: c0670353053f19642bb5bb432b82d7e4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1827,8 +1827,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -8.303081, y: -9.42, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.17, y: 0.17, z: 0.17}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 997041403}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1879,7 +1879,7 @@ SpriteRenderer:
   m_SortingLayerID: 165616099
   m_SortingLayer: 1
   m_SortingOrder: 50
-  m_Sprite: {fileID: -1279281639823943807, guid: 7b9f3391b160fd14db38835e28a27abf, type: 3}
+  m_Sprite: {fileID: -1279281639823943807, guid: c0670353053f19642bb5bb432b82d7e4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2053,8 +2053,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -8.303081, y: 0.61, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.17, y: 0.17, z: 0.17}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 997041403}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -2105,7 +2105,7 @@ SpriteRenderer:
   m_SortingLayerID: 165616099
   m_SortingLayer: 1
   m_SortingOrder: 50
-  m_Sprite: {fileID: -1279281639823943807, guid: 7b9f3391b160fd14db38835e28a27abf, type: 3}
+  m_Sprite: {fileID: -1279281639823943807, guid: c0670353053f19642bb5bb432b82d7e4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3453,8 +3453,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.7071068, w: 0.7071068}
   m_LocalPosition: {x: -17.19, y: -3.73, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.17, y: 0.17, z: 0.17}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 997041403}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
@@ -3505,7 +3505,7 @@ SpriteRenderer:
   m_SortingLayerID: 165616099
   m_SortingLayer: 1
   m_SortingOrder: 4
-  m_Sprite: {fileID: -1279281639823943807, guid: 7b9f3391b160fd14db38835e28a27abf, type: 3}
+  m_Sprite: {fileID: -1279281639823943807, guid: c0670353053f19642bb5bb432b82d7e4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3553,8 +3553,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 960, y: 462}
-  m_SizeDelta: {x: 3840.0002, y: 2160}
+  m_AnchoredPosition: {x: 960, y: 501.05}
+  m_SizeDelta: {x: 3840, y: 2316.2}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &978031934
 MonoBehaviour:
@@ -3693,7 +3693,7 @@ Transform:
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 8.287531, y: 5.3100224, z: 0.060203265}
   m_LocalScale: {x: 0.9993351, y: 0.9993351, z: 0.9993351}
-  m_ConstrainProportionsScale: 0
+  m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 462912249}
   - {fileID: 567893558}

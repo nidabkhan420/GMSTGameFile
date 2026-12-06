@@ -3,13 +3,13 @@ INCLUDE globals.ink
 ===Begin===
 # speaker:Anna # portrait:portrait1 # layout:left
 ~courtroom_theme = 1
-"Gertrude, let me tell you of that first day of the trial! I will say first that from our box, things were less than lively..."
+"Gertrude, let me fill you in on that first day of the trial! I will say first that from our box, things were less than lively..."
 "For I was seated next to Madame Adingdon that first day who was wholly disinterested in being there and asleep most of the time and had no patience for this whole affair...I believe the good Lady wish'd herself away..."
 "I wished so heartily that her sister in Law would be coming to sit and watch the trial with me...but she had fallen down and sprained her ankle and that was that and I was stuck with Madame Adingdon in the box..."
-"I had seen the night before that Sweet Squire me met, but Madame Adingdon in her opinionated way saw him and told me he looked like a <b>journeyman grocer</b> dressed out for the occasion..."
+"I had seen the night before that Sweet Squire I met, but Madame Adingdon in her opinionated way saw him and told me he looked like a <b>journeyman grocer</b> dressed out for the occasion..."
 "You can imagine, how could I after that wish for his conversation in such company now...such is the way of things I guess..."
 # speaker:Narrator # portrait:portrait0 # layout:left
-Gertude laughs having had her own encoutners with Madame Adingdon...
+Gertude laughs having had her own encounters with Madame Adingdon...
 # speaker:Anna # portrait:portrait1 # layout:left
 "I am sure you want to hear of the actual trial now...imagine again that you are in that grand hall with all the elegant lords and ladies of England..."
 +[Gertude Nods]->Start
@@ -36,13 +36,13 @@ Gertude laughs having had her own encoutners with Madame Adingdon...
 ->Meh
 ====FireWriting===
 # speaker:Anna # portrait:portrait1 # layout:left
-"As a defient specter draped in black she took her central place in the hall. Through her composed demeanor, a solitary beacon of innocence, she stood as an inditement of the hypocrisy of high society...where if she was but a man such vindictive tribunals would be cast aside!"
+"As a defiant specter draped in black she took her central place in the hall. Through her composed demeanor, a solitary beacon of innocence, she stood as an indictment of the hypocrisy of high society...where if she was but a man such vindictive tribunals would be cast aside!"
 #speaker:Gertrude # portrait:portrait2 # layout:right
- "I can just picture her now! She sounds so strikingly defient, full of composure and apparent fortitude!”
+ "I can just picture her now! She sounds so strikingly defiant, full of composure and apparent fortitude!”
 +[Continue]->Court
 ====Meh===
 # speaker:Anna # portrait:portrait1 # layout:left
-"Elizabeth Chudleigh took here place in the center of the hall, one could see that the craved the captive attention of all the eyes in that hall. The ego of her vanity could be seen in her own full black dress..."
+"Elizabeth Chudleigh took her place in the center of the hall, one could see that she craved the captive attention of all the eyes in that hall. The ego of her vanity could be seen in her own full black dress..."
 "Meant to present her as an innocent victim, all society remembered her dress as Iphigenia at the masquerade years earlier...a sheer fabric so revealing and scandalous that no black garment today could blot it out from the memories of the lords and ladies here!"
 #speaker:Gertrude # portrait:portrait2 # layout:right
  "It would have been a sight to see, the hypocrisy through which she embodies!"
@@ -65,7 +65,7 @@ Gertude laughs having had her own encoutners with Madame Adingdon...
 # speaker:Anna # portrait:portrait1 # layout:left
 "Quite a powerful speaker. I expected nothing less for such a high ranking figure. He most certainly left an impression to all present in the courtroom."
 #speaker:Gertrude # portrait:portrait2 # layout:right
- "Is that so, dear Anna? I am quite interested to hearing what this, Lord Bathurst might say."
+ "Is that so, dear Anna? I am quite interested in hearing what this Lord Bathurst might say."
 +[Onward!]->Court2
 ====Unimpressive===
 # speaker:Anna # portrait:portrait1 # layout:left
@@ -109,9 +109,9 @@ You are married to the Duke of Kingston whilst also being married to your husban
 ====Court3===
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 "My lords, jactitation concerns a claim that two people are married. If a man claims a woman as his wife, she may bring a suit against him, and he must prove his claim."
-"If he cannot, he <b>must</b> withdraw it. However, in this case, I belive the sentence from the Ecclesiastical Court was obtained through collusion."
+"If he cannot, he <b>must</b> withdraw it. However, in this case, I believe the sentence from the Ecclesiastical Court was obtained through collusion."
 # speaker:Anna # portrait:portrait1 # layout:left
-"My dearest Gertrude, I tried to understand! But collusion??? So the court may have been decieved??? My thoughts were rampant! Oh I had wished you were there in the moment too!"
+"My dearest Gertrude, I tried to understand! But collusion??? So the court may have been deceived??? My thoughts were rampant! Oh I had wished you were there in the moment too!"
 ~flirt_yuri = flirt_yuri+2.5
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 "I ask that the sentence from the Ecclesiastical Court be read aloud before this court."
@@ -144,7 +144,7 @@ Anna recounts to Gertrude in great detail about the proceedings from the Ecclesi
 Anna recounts to Gertrude in minor detail about the proceedings from the Ecclesiastical Court.
 +[Legal Arguments]->Court4
 ====Court4===
-# speaker:Mr. Wallace # portrait:portrait3 # layout:right
+# speaker:Mr. Wallace # portrait:portrait8 # layout:right
 "My Lords, I shall now explain the cause of the adjudication. The Ecclesiastical Court has already made its decision concerning this marriage. If that court has already declared the marriage annulled, then what purpose does this trial serve?"
 "Furthermore, it is impossible to prove that these examinations were even made in the first place."
 "I must further question how my client might claim to be married to multiple men when the supposed husband is... <b><i>deceased</i></b>."
@@ -152,7 +152,7 @@ Anna recounts to Gertrude in minor detail about the proceedings from the Ecclesi
  "Deceased!? Surely you jest!"
 # speaker:Anna # portrait:portrait1 # layout:left
 "I do not, dear Gertrude!! It is true! That Mr. Wallace spoke with confidence!! Though I must say that his manner was quite stiff and unpleasant and he seemed almost certain that his arguments would persuade the court."
-# speaker:Mr. Wallace # portrait:portrait3 # layout:right
+# speaker:Mr. Wallace # portrait:portrait8 # layout:right
 "I remain confident, my Lords, that these arguments will show why this trial should not proceed. The earlier decision cannot simply be ignored, and I trust that this court shall recognize the strength of our position."
 +[Yap about Mr. Wallace]
 ~flirt_yuri = flirt_yuri+1.4
@@ -165,7 +165,7 @@ Anna recounts to Gertrude in minor detail about the proceedings from the Ecclesi
 "Yet, his manner was not at all pleasing to me! His choice of words was good, but his delivery was far from elegant. He makes so many arguments that it is difficult to keep track of them all. O'Gertrude, dear darling, it made my head spin!!"
 +[Head Spinning Dialogue]->Court5
 =====Court5===
-# speaker:Mr. Wallace # portrait:portrait3 # layout:right
+# speaker:Mr. Wallace # portrait:portrait8 # layout:right
 "The question before us is whether this court can disregard the decision already made by the Ecclesiastical Court. I submit that the matter deserves careful consideration before any judgement is reached."
 # speaker:Lord Bathurst # portrait:portrait4 # layout:right
 "The court will hear the remaining arguments."
@@ -174,7 +174,7 @@ Anna recounts to Gertrude in minor detail about the proceedings from the Ecclesi
 # speaker:Narrator # portrait:portrait0 # layout:left
 Lord Mansfield carries on with his spiel, Anna's full attention, in the moment, was on the lawyers, listening to every word as not to miss a single detail. Once he concluded, a man, Dr. Calvert, rose to speak in Elizabeth's favor...
 # speaker:Dr. Calvert # portrait:portrait8 # layout:right
-"My Lords, I ask that the circumstances surrounding this marriage and the proceedings of the Ecclesiastical Court be carefully considered. The court must examine whether the earlier decision has been properly understood and whether the present acccusation can be established..."
+"My Lords, I ask that the circumstances surrounding this marriage and the proceedings of the Ecclesiastical Court be carefully considered. The court must examine whether the earlier decision has been properly understood and whether the present accusation can be established..."
 +[Words become garbled...]
 ~Scandal = Scandal-7
 ~flirt_yuri = flirt_yuri-4
@@ -192,7 +192,7 @@ Lord Mansfield carries on with his spiel, Anna's full attention, in the moment, 
 # speaker:Dr. Winn # portrait:portrait8 # layout:right
 "My Lords, I shall ask this court to consider the same matter from another perspective. We must not overlook the earlier proceedings, nor should we assume that the accusation alone settles the question. The arguments in favor of the prisoner deserve the same careful attention as those against her..."
 # speaker:Narrator # portrait:portrait0 # layout:left
-The lawyers finish their arguments, and the judges consider the issue of collusiuons surrounding the earlier Ecclesiastical Court sentence.
+The lawyers finish their arguments, and the judges consider the issue of collusion surrounding the earlier Ecclesiastical Court sentence.
 +[Consider Carefully]
 ~Scandal = Scandal+7
 ->Court7
@@ -244,13 +244,13 @@ Gertrude looks up at the twinkling of stars. Their talk had gone on for quite a 
 "Yes. Till tomorrow, Gertrude dear."
 # speaker:Narrator # portrait:portrait0 # layout:left
 ~footsteps_heels = 1
-Anna and Gertrude hug each other {flirt_yuri >= 25:for quite a long time before parting ways, their hands lingering on each other as the began walking away.}{flirt_yuri < 20:before walking away.}
+Anna and Gertrude hug each other {flirt_yuri >= 25:for quite a long time before parting ways, their hands lingering on each other as the other began walking away.}{flirt_yuri < 20:before walking away.}
 ...
-->NextScene
+ b  
 =====Youjusthatelesbianyuri===
 ~footsteps_heels = 0
 # speaker:Anna # portrait:portrait1 # layout:left
-"Oh great heavens! I did not notice the time! Shall we meet same time tomorrow, dear Gertrude?"
+"Oh great heavens! I did not notice the time! Shall we meet at the same time tomorrow, dear Gertrude?"
 # speaker:Gertrude # portrait:portrait2 # layout:left
 "But of course, darling! Till tomorrow, then."
 # speaker:Narrator # portrait:portrait0 # layout:left
@@ -258,7 +258,3 @@ Anna and Gertrude hug each other before parting ways.
 ~footsteps_heels = 1
 +[Continue to next day]
 ->NextScene
-===NextScene===
-~var_reset()
-~scenechange = 3
-->DONE

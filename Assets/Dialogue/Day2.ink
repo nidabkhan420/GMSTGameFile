@@ -12,7 +12,7 @@ After a long night of yearning, a new day finally dawns on England. A Great Nort
 # speaker:Narrator # portrait:portrait0 # layout:left
 ~tea_pour = 1
 ~tea_sip = 1
-Anna and Gertrude both take a seat at the garden. Gertrude pulls out all her tea supplies and prepares the drinks as Anna cleared her throat to begin...
+Anna and Gertrude both take a seat at the garden. Gertrude pulls out all her tea supplies and prepares the drinks as Anna clears her throat to begin...
 +[Let the Court begin!]
 ->Start
 ===Start===
@@ -54,7 +54,7 @@ Elizabeth Chudleigh enters the audience, all eyes focusing on her in her dramati
 "Oh my... it just keeps getting better, my dearest Anna!”
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 "Allow me to start by saying that Lady Elizabeth is NOT a married woman. She was known to deceive her previous-"
-# speaker:Mr. Wallace # portrait:portrait3 # layout:right
+# speaker:Mr. Wallace # portrait:portrait8 # layout:right
 "We have said that the Ecclesiastical Court had already settled the matter of Elizabeth's marriage!"
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 "I say, it would do you well, Mr. Wallace, to show respect to those who are talking!"
@@ -62,8 +62,8 @@ Elizabeth Chudleigh enters the audience, all eyes focusing on her in her dramati
 The audience's breath was held as the two men started a back and forth.
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 "Many nobles know that Lady Elizabeth was known to deceive her previous marriages and thus it is to no surprise to believe that she's doing the same here!"
-# speaker:Mr. Wallace # portrait:portrait3 # layout:right
-"We need not continue this trial as it would be a waste of the Lords' time. I'm sure that his Lordship respects the decision made by the Ecclesiastical Court, and such should terminate this trial."
+# speaker:Mr. Wallace # portrait:portrait8 # layout:right
+"We need not continue this trial as it would be a waste of the Lords' time. I'm sure that his Lordship respects the decision made by the Ecclesiastical Court, and as such should terminate this trial."
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 "That's quite the defensive speech, Mr. Wallace, your confidence stands strong. Though, you speak as if you know his Lordship personally."
 # speaker:Narrator # portrait:portrait0 # layout:left
@@ -75,7 +75,7 @@ Whispers broke out in the crowd as the two men started speaking more aggressivel
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "They bicker like children, Anna! It is so entertaining!”
 #speaker:Anna # portrait:portrait1 # layout:left
-"I agree, my dear Gertrude! I felt as if ants had crawl into my pants, I just could not sit still!"
+"I agree, my dear Gertrude! I felt as if ants had crawled into my pants, I just could not sit still!"
 +[Then, the most exciting turn of events!]
 ~Scandal = Scandal + 5
 ->HOLYSHITWHOISTHISGUY
@@ -89,7 +89,7 @@ The whole courtroom falls silent at the sudden interruption. The man's voice boo
 # speaker:Lord Bathurst # portrait:portrait4 # layout:right
 "I do say, what insolence may this be? You best hold your tongue, lest you get tossed out."
 # speaker:??? # portrait:portrait0 # layout:right
-"My sincerest apologies, your Lordship. But I must speak out against Mr. Wallace's statement, for he is blinded by his allegience to the accused and to the Court."
+"My sincerest apologies, your Lordship. But I must speak out against Mr. Wallace's statement, for he is blinded by his allegiance to the accused and to the Court."
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "Oh goodness! Who could this mystery man be, Anna??”
 #speaker:Anna # portrait:portrait1 # layout:left
@@ -99,16 +99,16 @@ The whole courtroom falls silent at the sudden interruption. The man's voice boo
 # speaker:Narrator # portrait:portrait0 # layout:left
 A man steps out before the court. It was the Solicitor General of England and Wales, Sir Alexander Wedderburne.
 # speaker:Sir Wedderburne # portrait:portrait8 # layout:right
-"My sincerest apologies, your Lordship. But I must speak out against Mr. Wallace's statement, for he is blinded by his allegience to the accused and to the Court."
+"My sincerest apologies, your Lordship. But I must speak out against Mr. Wallace's statement, for he is blinded by his allegiance to the accused and to the Court."
 # speaker:Lord Bathurst # portrait:portrait4 # layout:right
-"Ah, Sir Wedderburne. It's a pleasure to make your acquaintance today. Though today you sit as an audience member today, so I must ask what compels you to interrupt the court?"
+"Ah, Sir Wedderburne. It's a pleasure to make your acquaintance today. Though today you sit as an audience member today, I must ask what compels you to interrupt the court?"
 # speaker:Mr.Wallace # portrait:portrait8 # layout:right
 "Hold on...! Your Lordship, you cannot allow-"
 # speaker:Lord Bathurst # portrait:portrait4 # layout:right
 ~gavelbang = 1
 "Silence, Mr. Wallace. The Solicitor General shall be allowed to make his argument."
 # speaker:Elizabeth # portrait:portrait5 # layout:right
-"I hardly think that is fair, my Lord. You cannot allow an audience member make a statement like that! He deserves to be thrown out! Regardless of his status."
+"I hardly think that is fair, my Lord. You cannot allow an audience member to make a statement like that! He deserves to be thrown out! Regardless of his status."
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "Elizabeth can speak?!”
 ~gavelbang = 0
@@ -117,10 +117,10 @@ A man steps out before the court. It was the Solicitor General of England and Wa
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "Oh this drama! It's palpable. I can practically taste the tension as you tell me! Keep going!”
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
-"I hardly think you are in position to give an argument, Mrs. Chudleigh. You best hold your tongue."
+"I hardly think you are in a position to give an argument, Mrs. Chudleigh. You best hold your tongue."
 # speaker:Sir Wedderburne # portrait:portrait8 # layout:right
-"I say, Lord Bathurst, the Ecclesiastical Court is easily swayed, especially to those with the available wealth. Should the court be presented with enough coin"
-"one could easily obtain a sentence that annulls a marriage without going through a professional legal process."
+"I say, Lord Bathurst, the Ecclesiastical Court is easily swayed, especially to those with the available wealth. Should the court be presented with enough coin."
+"One could easily obtain a sentence that annuls a marriage without going through a professional legal process."
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 "The Ecclesiastical Court is a failure, my Lordship. We simply cannot rely on their statements, much like America rejecting the Crown."
 # speaker:Narrator # portrait:portrait0 # layout:left
@@ -129,7 +129,7 @@ Whispers penetrated the air as the two men bashed the Ecclesiastical Court witho
 "Your Lordship! They are mocking the Ecclesiastical Court! You si-"
 # speaker:Lord Bathurst # portrait:portrait4 # layout:right
 "Silence, Mr. Wallace. While I do acknowledge your argument, we cannot ignore serious accusations simply because the Ecclesiastical Court had examined it. As Mr. Thurloe and Sir Wedderburne have stated, I fully believe in the potential corruption of the Court."
-"Though, for such strong arguments, I hope that <i>you</i> can supply the court with evidence of such statement and how that may be relevant to this case."
+"Though, for such strong arguments, I hope that <i>you</i> can supply the court with evidence of such a statement and how that may be relevant to this case."
 +[Mr. Wallace looked as if his confidence was fleeing.]
 ~flirt_yuri = flirt_yuri+5
 ~Scandal = Scandal+7
@@ -147,7 +147,7 @@ Whispers penetrated the air as the two men bashed the Ecclesiastical Court witho
 "Just you wait, Gertrude! The court will soon be filled with such tension!"
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "Oh? "
-+[The Court officials had to made a decision.]
++[The Court officials have to make a decision.]
 ~Scandal = Scandal+5
 ~flirt_yuri = flirt_yuri+2
 ->Recess
@@ -160,7 +160,7 @@ Whispers penetrated the air as the two men bashed the Ecclesiastical Court witho
 "I do agree! But there is more."
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "Oh? "
-+[The Court officials had to made a decision.]
++[The Court officials have to make a decision.]
 ~Scandal = Scandal+5
 ~flirt_yuri = flirt_yuri+2
 ->Recess
@@ -173,13 +173,13 @@ Whispers penetrated the air as the two men bashed the Ecclesiastical Court witho
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 ~crowdgasp = 1
 "Allow me to start by saying that Lady Elizabeth is NOT a married woman. She was known to deceive her previous marriages thus it's to no surprise to believe she's doing the same here."
-# speaker:Mr. Wallace # portrait:portrait3 # layout:right
+# speaker:Mr. Wallace # portrait:portrait8 # layout:right
 "We have said that the Ecclesiastical Court had already settled the matter of Elizabeth's marriage. We do not need to continue the trial because it would be a waste of the Lords' time."
 # speaker:Narrator # portrait:portrait0 # layout:left
-The the crowd whisper to each other in scattered murmurs.
+The crowd whisper to each other in scattered murmurs.
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 "We are not wasting the Lord's time. Bigamy is a serious crime. We cannot dismiss the case because a previous court looked at her marriage."
-# speaker:Mr. Wallace # portrait:portrait3 # layout:right
+# speaker:Mr. Wallace # portrait:portrait8 # layout:right
 "But..."
 # speaker:Lord Bathurst # portrait:portrait4 # layout:right
 "While I understand that Mr. Thurloe has concerns from said court. We must respect the Ecclesiastical Court's decision. However, I do agree that we cannot ignore such serious accusations of Bigamy just because the matter has already been examined."
@@ -189,7 +189,7 @@ The the crowd whisper to each other in scattered murmurs.
 ~flirt_yuri = flirt_yuri-5
 ~Scandal = Scandal-5
 ->Holyshityouactualaresoboringpickbetterchoices
-+[It was most Satisfying of a look!]
++[It was most satisfying of a look!]
 ~flirt_yuri = flirt_yuri+6
 ~Scandal = Scandal+3
 ->Whatawhimp
@@ -203,20 +203,20 @@ The the crowd whisper to each other in scattered murmurs.
 "My sincerest apologies, Gertrude. The court was quite drab this day. Though, what happened next was quite peculiar!"
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "Oh? "
-+[The Court officials had to made a decision.]
++[The Court officials have to make a decision.]
 ~Scandal = Scandal+5
 ~flirt_yuri = flirt_yuri+2
 ->Recess
 ====Whatawhimp===
 #speaker:Anna # portrait:portrait1 # layout:left
-"He did, infact. It brought me great satisfaction to see him lose confidence!"
+"He did, in fact. It brought me great satisfaction to see him lose confidence!"
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "About time something interesting happened, my dear Anna."
 #speaker:Anna # portrait:portrait1 # layout:left
 "Yes, apologies, Gertrude. The court was quite drab this day. Though, what happened next was quite peculiar!"
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "Oh?"
-+[The Court officials had to made a decision.]
++[The Court officials have to make a decision.]
 ~Scandal = Scandal+5
 ->Recess
 ====Recess===
@@ -224,7 +224,7 @@ The the crowd whisper to each other in scattered murmurs.
 "It is decided. We must consult with the other judges and decide if this trial should resume."
 # speaker:Narrator # portrait:portrait0 # layout:left
 ~crowdchatter_loop = 1
-The the crowd broke out into conversation as the judges as Lord Bathurst exited to the back of the courtroom. People talking to each other, wondering if the trial would continue.
+The crowd broke out into conversation as the judges as Lord Bathurst exited to the back of the courtroom. People talking to each other, wondering if the trial would continue.
 #speaker:Anna # portrait:portrait1 # layout:left
 "I wanted to follow the judges and His Lordship to see what would happen, but we were not permitted to follow. We were instructed to stay in the courtroom. As such, I had to wait for their decision."
 #speaker:Gertrude # portrait:portrait2 # layout:right
@@ -244,7 +244,7 @@ After a long and arduous wait, the judges and His Lordship finally returned. The
 # speaker:Lord Bathurst # portrait:portrait4 # layout:right
 "We have come to the decision that the trial... will continue!"
 #speaker:Gertrude # portrait:portrait2 # layout:right
-"So after all that arguing, Mr. Wallace had accomplised absolutely nothing? How wonderful!"
+"So after all that arguing, Mr. Wallace had accomplished absolutely nothing? How wonderful!"
 #speaker:Anna # portrait:portrait1 # layout:left
 "I do agree, dearest Gertrude. I found it most wonderful indeed."
 ~flirt_yuri = flirt_yuri+4
@@ -252,7 +252,7 @@ After a long and arduous wait, the judges and His Lordship finally returned. The
 # speaker:Narrator # portrait:portrait0 # layout:left
 Mr. Wallace whispers something to Elizabeth.
 # speaker:Lord Mansfield # portrait:portrait7 # layout:right
-"Given the sudden events of today, I call for the court to be adjourned. I sense that we are in for a long trial. Gather your witnesses, for tomorrow I wish to here testimonies."
+"Given the sudden events of today, I call for the court to be adjourned. I sense that we are in for a long trial. Gather your witnesses, for tomorrow I wish to hear testimonies."
 # speaker:Clerk # portrait:portrait8 # layout:right
 ~crowdrising = 1
 ~gavelbang = 1
@@ -271,9 +271,9 @@ Mr. Wallace whispers something to Elizabeth.
 # speaker:Anna # portrait:portrait1 # layout:left
 "The ways of the court is beyond me, my dearest Gertrude."
 # speaker:Narrator # portrait:portrait0 # layout:left
-Anna looks up at the twinkling of stars as the slowly blinked in the sky. Yet another day had gone by like that.
+Anna looks up at the twinkling of stars as they slowly blinked in the sky. Yet another day had gone by like that.
 # speaker:Anna # portrait:portrait1 # layout:left
-"Yes, I suppose we must. We shall reconviene tomorrow, my dearest Gertrude."
+"Yes, I suppose we must. We shall reconvene tomorrow, my dearest Gertrude."
 +[Bid Farewell]
 ->FareTheeWell
 +[Bid Farewell, but Sweeter]
@@ -292,7 +292,7 @@ And the two ladies walk off back to their homes, ready to get the night over wit
 ->NextScene
 ===NextScene===
 ~var_reset()
-~scenechange = 4
+~scenechange = 3
 ->DONE
 ===FarestTheeestWellestMySweetSucculentHoneySuckleofaLadySoFineandFareandAlltheInBetweensDontForgetAboutMeNow===
 # speaker:Anna # portrait:portrait1 # layout:left
@@ -303,7 +303,7 @@ And the two ladies walk off back to their homes, ready to get the night over wit
 "Farewell, dear Gertrude."
 # speaker:Narrator # portrait:portrait0 # layout:left
 ~footsteps_heels = 1
-The two ladies give each other a bit longer of a hug, smiled at each other, and walked off in the twilight, excited to continue the tale tomorrow.
+The two ladies gave each other a bit longer of a hug, smiled at each other, and walked off in the twilight, excited to continue the tale tomorrow.
 ......
 +[Continue to next day]
 ->NextScene
@@ -321,12 +321,12 @@ The audience was relatively silent. A couple coughs scattered about.
 "I beg your pardon?"
 ~gavelbang = 0
 #speaker:Anna # portrait:portrait1 # layout:left
-"Yes. It surprised me the most, but given how litte drama had really happened, the court had decided that this trial really was not worth it."
+"Yes. It surprised me the most, but given how little drama had really happened, the court had decided that this trial really was not worth it."
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "But... Huh... Well that stings, don't it?"
 # speaker:Narrator # portrait:portrait0 # layout:left
 Elizabeth Chudleigh sighed a sigh of relief and Mr. Wallace was beaming.
-# speaker:Mr. Wallace # portrait:portrait3 # layout:right
+# speaker:Mr. Wallace # portrait:portrait8 # layout:right
 "I thank you, your Lordship, for your collective decision to uphold the Ecclesiastical Court's decision."
 # speaker:Clerk # portrait:portrait8 # layout:right
 "All rise! The court is adjourned."
@@ -344,7 +344,7 @@ Elizabeth Chudleigh sighed a sigh of relief and Mr. Wallace was beaming.
 #speaker:Anna # portrait:portrait1 # layout:left
 "I wish I could've changed the outcome, my dear Gertrude. But alas, I am but a civilian."
 # speaker:Narrator # portrait:portrait0 # layout:left
-Gertrude sighs and slumps in her chair. She felt defeated from the lack of a trial that she heard so much about. The people most definetly exaggerated the tale.
+Gertrude sighs and slumps in her chair. She felt defeated from the lack of a trial that she heard so much about. The people most definitely exaggerated the tale.
 ~flirt_yuri = 0
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "My dearest Anna, I suppose at this point it is time for me to depart. I must go back to the English Isles."
@@ -355,7 +355,7 @@ Gertrude sighs and slumps in her chair. She felt defeated from the lack of a tri
 # speaker:Narrator # portrait:portrait0 # layout:left
 Anna watches as Gertrude stands up and walks out of the garden, leaving her alone with her thoughts.
 ~footsteps_heels = 1
-The Grand Trial of Bigamy had ended with a whimper, Elizabeth Chudleigh was let free without much a struggle as the court had decided it was not quite worth it to continue. Elizabeth lived a peaceful and comfortable life in England, without worry.
+The Grand Trial of Bigamy had ended with a whimper, Elizabeth Chudleigh was let free without much of a struggle as the court had decided it was not quite worth it to continue. Elizabeth lived a peaceful and comfortable life in England, without worry.
 ......
 +[Continue]
 ->QuickEnd

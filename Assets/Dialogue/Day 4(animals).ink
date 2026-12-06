@@ -6,7 +6,7 @@ INCLUDE globals.ink
 The ensuing day, Gertrude was {flirt_yuri >= 40: painstaking waiting}{flirt_yuri < 40: patiently waiting}for her dear friend Anna to come by. The continuation of the trial had her mind {Scandal >= 40: ablaze. Just the sheer thought of the fate of Elizabeth Chudleigh, she could not wait to hear whose spoke next!}{Scandal < 40: wondering. Just thinking about the fate of Elizabeth Chudleigh, she could only ponder on where this trial goes}
 ~footsteps_heels = 1
 # speaker:Narrator # portrait:portrait0 # layout:left
-At such a thought, Gertrude mindlessly stirred her tea. She could not help but imagine how it all ends. This being day 4 of the trial, is is close to the end. The unfamiliar tea certainly did not help Gertrude's mind while it wonders. 
+At such a thought, Gertrude mindlessly stirred her tea. She could not help but imagine how it all ends. This being day 4 of the trial, it is close to the end. The unfamiliar tea certainly did not help Gertrude's mind while it wonders. 
 # speaker:Anna # portrait:portrait1 # layout:left
 ".....Gertrude? Earth to Gertrude?"
 #speaker:Gertrude # portrait:portrait2 # layout:right
@@ -21,18 +21,18 @@ Gertrude shakes her head, as though she is waking up.
 ~flirt_yuri = flirt_yuri + 5
 ===StrangeTeaTime===
 #speaker:Gertrude # portrait:portrait2 # layout:right
-"I do need to mention my deary, but they were unfortunately out of Jeresy tea this morning. All they had was this tea...that I cannot seem to remember the name of?"
+"I do need to mention my deary, but they were unfortunately out of Jersey tea this morning. All they had was this tea...that I cannot seem to remember the name of?"
 # speaker:Anna # portrait:portrait1 # layout:left
-"It is alright, my darling. I had expected one of these days, I would not be able to drink my precious tea. Especially with the constant battles that are happening nowadays."
+"It is alright, my darling. I had expected that one of these days, I would not be able to drink my precious tea. Especially with the constant battles that are happening nowadays."
 ~tea_sip = 1
 # speaker:Anna # portrait:portrait1 # layout:left
-"It is not too...bad. It certainly an interesting taste."
+"It is not too...bad. It certainly has an interesting taste."
 +[...]->WeridTeaWonderWatCouldHappen
 +[..!]->TeaTea
 ===TeaTea===
 ~flirt_yuri = flirt_yuri + 5
 #speaker:Gertrude # portrait:portrait2 # layout:right
-"Well nothing can be quite as good as your Jeresy tea. Fortunately, from they spoke of, they are recieving more Jeresy tonight. So it should be here for tomorrow!"
+"Well nothing can be quite as good as your Jersey tea. Fortunately, from what they spoke of, they are recieving more Jersey tonight. So it should be here for tomorrow!"
 # speaker:Anna # portrait:portrait1 # layout:left
 "Such pleasant news indeed!"
 +[Contiune on]->SmoothRecovery
@@ -44,7 +44,7 @@ Gertrude shakes her head, as though she is waking up.
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "Besides that, my dear friend. I was beginning to worry that you were going to abandon me today!."
 # speaker:Anna # portrait:portrait1 # layout:left
-"My apologies, Gertrude. You remember Geogre, right?
+"My apologies, Gertrude. You remember George, right?
 +[Yes]->BroTime
 ~flirt_yuri = flirt_yuri + 3
 +[No]->WhoThat
@@ -52,7 +52,7 @@ Gertrude shakes her head, as though she is waking up.
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "Ah yes, your dear brother! Speaking of which, how is he? I heard he recently got engaged, is that true? 
 # speaker:Anna # portrait:portrait1 # layout:left
-"Yes! Finally to dear Henrietta. However they are waiting after the fighting is over to get properly married. As he's due to join anyday now."
+"Yes! Finally to dear Henrietta. However they are waiting after the fighting is over to get properly married. As he's due to join any day now."
 # speaker:Anna # portrait:portrait1 # layout:left
 "Aside from that, he was actually one of Lord Steward's attendants during this trial. He even gets to hear the debates in the house of Lords."
 # speaker:Anna # portrait:portrait1 # layout:left
@@ -71,7 +71,7 @@ Gertrude stood up and lean over the table in excitement
 # speaker:Anna # portrait:portrait1 # layout:left
 "Here's the jiff of it:"
 # speaker:Anna # portrait:portrait1 # layout:left
-"I was unable to get a ticket to fourth day of the trial."
+"I was unable to get a ticket for the fourth day of the trial."
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "Ah well it is alright Anna! We shall get the tea one way or another-”
 # speaker:Anna # portrait:portrait1 # layout:left
@@ -127,11 +127,11 @@ A <i>normalcy</i> at this point of the trial.
 ".....!!!"
 //Yes normal portrait for thruloe (just for this moment!). It's kinda of funny if thurloe is the only one w/o a animal, sort of like a straight man in a comedy (for now)-G//
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
-"Sorry, my Lordships, but do my eyes decieve me......is your head on right, My Lord?!?"
+"Sorry, my Lordships, but do my eyes deceive me......is your head on right, My Lord?!?"
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right 
-"What could you ever possiblity mean? This courtroom is no laughing matter, Mr.Thurloe! Please reframe from such comments at once!"
+"What could you ever possibly mean? This courtroom is no laughing matter, Mr.Thurloe! Please refrain from such comments at once!"
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right 
-"(Sighs)...Or perhaps, this trial has gone for too long. Do you need a breather?" 
+"(Sighs)...Or perhaps, this trial has gone on for too long. Do you need a breather?" 
 +[Yes.]
 ->ThurloeGoesToLooneyBin
 +[No, please proceed with the trial.]
@@ -150,7 +150,7 @@ Mr.Thurloe took off running as though he seen a ghost! Honestly Annie, it was th
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 "How uncivilized..."
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
-"Without a prosecution, this trial will be postpone until tomorrow."
+"Without a prosecution, this trial will be postponed until tomorrow."
 # speaker:Clerk # portrait:portrait8 # layout:right
 "All rise! The court is adjourned."
 ~crowdrising = 1
@@ -164,16 +164,16 @@ Mr.Thurloe took off running as though he seen a ghost! Honestly Annie, it was th
 ===BYE===
 //Scene back to tearoom//
 # speaker:Anna # portrait:portrait1 # layout:left
-"That is all my brother told me. As unexpectly that would prove to be the last day of the trial. As Mr.Thurloe did not attend the next day."
+"That is all my brother told me. As unexpectedly that would prove to be the last day of the trial. As Mr.Thurloe did not attend the next day."
 # speaker:Anna # portrait:portrait1 # layout:left
-"He was later found on the shoreline muttering "He was a donkey and she was fox" over and over again. He was deemed unfit to continue on. Without him, the judges decided to end the trial, with Elizabeth cleared of all charges"
+"He was later found on the shoreline muttering "He was a donkey and she was fox, and I...was a walrus" over and over again. He was deemed unfit to continue on. Without him, the judges decided to end the trial, with Elizabeth cleared of all charges"
 #speaker:Gertrude # portrait:portrait2 # layout:Right
 "Does it really end like that, dear Anna? I was expecting more drama, more turmoil. A barely four day trial? I feel most disappointed."
 #speaker:Anna # portrait:portrait1 # layout:Left
 “I wish I could've changed the outcome, my dear Gertrude. But alas, I am but a civilian."
 # speaker:Narrator # portrait:portrait0 # layout:left
-Gertrude sighs and slumps in her chair. She felt defeated from the lack of a trial that she heard so much about. The people most definetly exaggerated the tale.
-~flirt_yuri = 0
+Gertrude sighs and slumps in her chair. She felt defeated from the lack of a trial that she heard so much about. The people most definitely exaggerated the tale.
+~flirt_yuri = -2147483647
 #speaker:Gertrude # portrait:portrait2 # layout:Right
 "My dearest Anna, I suppose at this point it is time for me to depart. I must go back to the English Isles."
 #speaker:Anna # portrait:portrait1 # layout:Left
@@ -183,7 +183,7 @@ Gertrude sighs and slumps in her chair. She felt defeated from the lack of a tri
 # speaker:Narrator # portrait:portrait0 # layout:left
 Anna watches as Gertrude stands up and walks out of the garden, leaving her alone with her thoughts.
 ~footsteps_heels = 1
-The Grand Trial of Bigamy had ended with a whimper, Elizabeth Chudleigh was let free without much a struggle as the court had decided it was not quite worth it to continue. Elizabeth lived a peaceful and comfortable life in England, without worry.
+The Grand Trial of Bigamy had ended with a whimper, Elizabeth Chudleigh was let free without much of a struggle as the court had decided it was not quite worth it to continue. Elizabeth lived a peaceful and comfortable life in England, without worry.
 ......
 ~var_reset()
 ~scenechange = 99
@@ -201,9 +201,9 @@ The Grand Trial of Bigamy had ended with a whimper, Elizabeth Chudleigh was let 
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 “Very well. We shall commence with the trial. Bring forward the prosecution’s witness.”
 # speaker:George # portrait:portrait18 # layout: left
-A gentleman with full suit walks. He appears to be a bit nervous.
+A gentleman in a full suit walks to the stand. He appears to be a bit nervous!
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right
-"Good day good sir, thank you for tesitflyng, to begin I’d like to ask for your last name."
+"Good day good sir, thank you for testiflying, to begin I’d like to ask for your last name."
 # speaker:Mr. Caesar Hawkins # portrait:portrait13 # layout:right 
 "Caesar Hawkins, my Lord"
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right
@@ -264,7 +264,7 @@ A gentleman with full suit walks. He appears to be a bit nervous.
 +[Start with Mr. Barrington]->DoubleWHOOOOOOO
 ===DoubleWHOOOOOOO===
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
-"Please step fourth Mr. Barrington
+"Please step forth Mr. Barrington
 # speaker:Narrator # portrait:portrait0 # layout:left
 ...The courtroom is silent...
 # speaker:Clerk # portrait:portrait17 # layout:right
@@ -275,9 +275,9 @@ A gentleman with full suit walks. He appears to be a bit nervous.
 ->WHOOOOOOO
 ===WHOOOOOOO===
 # speaker:George # portrait:portrait18 # layout:left 
-"A women gracely steps into the courtroom, wearing a pink dress."
-+[Carry on]->CreepWhyYouStaringTooMuch
-+[Look futher]->CreepWhyYouStaringTooMuch
+"A woman graciously steps into the courtroom, wearing a pink dress."
++[Carry on]->MoreMoreMAsMass
++[Look further]->CreepWhyYouStaringTooMuch
 ===CreepWhyYouStaringTooMuch===
 ~Scandal = Scandal + 5
 # speaker:George # portrait:portrait18 # layout:left 
@@ -299,15 +299,15 @@ A gentleman with full suit walks. He appears to be a bit nervous.
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "It reminds me of you, darling"
 #speaker:Gertrude # portrait:portrait2 # layout:right
-"Always giving me the fulles detail. Leaving me spoiled with such a complete story!"
+"Always giving me the fullest detail. Leaving me spoiled with such a complete story!"
 # speaker:Anna # portrait:portrait1 # layout:left
 "You flatter me too much dear!"
 #speaker:Gertrude # portrait:portrait2 # layout:right
-"Now, plaease do continue on! I need to hear what Mrs. Fettyplace has to say!"
+"Now, please do continue on! I need to hear what Mrs. Fettyplace has to say!"
 +[Continue On]->MoreMoreMAsMass
 ===CreepCreepCreeping===
 #speaker:Gertrude # portrait:portrait2 # layout:right
-"How... pelicular of him"
+"How... peculiar of him"
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "Nevertheless, please do continue on."
 +[Continue On]->MoreMoreMAsMass
@@ -337,7 +337,7 @@ Mrs. Fettyplace glances towards lady Chudleigh.
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 "Mr.Wallace! It is not your turn! Let Mr. Thurlow continue-”
 # speaker:Mrs. Fettyplace # portrait:portrait14 # layout:right 
-“-Well, sorry for interupting my Lords, there was one time when we were getting tea, that August actually came with us."
+“-Well, sorry for interrupting my Lords, there was one time when we were getting tea, that August actually came with us."
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right
 “ So, to reiterate, when you got tea with Elizabeth, she brought her husband.”
 +[...yes?]->DivorceBeheadedDieDivorceBeheadSurvive
@@ -351,9 +351,9 @@ Mrs. Fettyplace glances towards lady Chudleigh.
 # speaker:Mr. Wallace # portrait:portrait10 # layout:right
 “ You seem unsure, Mrs.Fettyplace”
 # speaker:Mrs. Fettyplace # portrait:portrait14 # layout:right 
- “ I was not sure what their marital status was at point in time.”
+ “ I was not sure what their marital status was at that point in time.”
  +[Question calmly]->WhatAGent
- +[Question agressively]->UghMan
+ +[Question aggressively]->UghMan
  ===WhatAGent===
 # speaker:Mr. Wallace # portrait:portrait10 # layout:right
 “So were they married or not?”
@@ -369,7 +369,7 @@ Mrs. Fettyplace glances towards lady Chudleigh.
 # speaker:Mr. Wallace # portrait:portrait10 # layout:right
 “So were they married or not?! I need a concrete answer."
 # speaker:Mrs. Fettyplace # portrait:portrait14 # layout:right 
-"I never asked if they were married! 
+"I have never asked if they were married! 
 # speaker:Mrs. Fettyplace # portrait:portrait14 # layout:right 
 "I am already disgusted with myself for associating with her..."
 # speaker:Mrs. Fettyplace # portrait:portrait14 # layout:right 
@@ -423,59 +423,59 @@ The courtroom stayed slient for quite awhile...
 "Sudennly a man burst into the courtroom, seemingly out of breathe! I never seen Lord Bathurst so furious!"
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 "Lord Barrington! So nice of you to finally join us."
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 "Sorry...My Lordships...I-"
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
-"Enough delay! The questioning will commences at once!"
+"Enough delay! The questioning will commence at once!"
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 “Mr.Barrington! Could you explain your relevance to the trial?”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 “I...was... called as an acquaintance of Lady Elizabeth”
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right
 “Then how were you acquainted with Lady Elizabeth in the first place?”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 “I-...I...”
 # speaker:Narrator # portrait:portrait0 # layout:left
 Lord Barrington quickly glances towards Elizabeth Chudleigh
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 “The Lady...had...a"
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right
 “Out with it Lord Barrington!”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 “I-...I...can't!”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 “The Lady confided in me my Lords.”
 # speaker:Mr. Wallace # portrait:portrait10 # layout:right
 “Good gracious, Lord Barrington!"
 # speaker:Mr. Wallace # portrait:portrait10 # layout:right
 "Surely as her confidant you can share with us her words on the status of her marriage.”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 “I apologize but I cannot share that my lord.”
 //CourGoesWIld/
 # speaker:Mr. Wallace # portrait:portrait10 # layout:right
 “Pardon!?”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
-“I cannot share the Lady’s private discussions my Lord.”
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
+“I cannot share the Lady’s private discussions with my Lord.”
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 “Why not!?”
 # speaker:Narrator # portrait:portrait0 # layout:left
 Lord Barrington still glancing towards Elizabeth Chudleigh,
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 “As a man of honor, I must commit to the oaths I make!”
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 “Lord Barrington!You made an oath to the court, did you not!”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
-“I took an oath of honesty same as I took an oath to a Lady not to divest her secrets.”
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
+“I took an oath of honesty, same as I took an oath to a Lady not to divest her secrets.”
 # speaker:Elizabeth # portrait:portrait9 # layout:right
 “...”
 # speaker:Elizabeth # portrait:portrait9 # layout:right
 “Er- Lord Barrington, please, disregard our friendship if you must. Share with the court our discussion.”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
-“You wound me my lady! To believe an honest man’s word is so shallow.”
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
+“You wounded me my lady! To believe an honest man’s word is so shallow.”
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 “Escort the witness from the court at once!, we shall discuss punishment for disruption.”
 # speaker:George # portrait:portrait18 # layout: left
-"Annie! I never seen a man tremble so much! Just the mention of punishment and Elizabeth’s icey stare, Lord Barrington was practically dragged off of the court. 
+"Annie! I have never seen a man tremble so much! Just the mention of punishment and Elizabeth’s icy stare, Lord Barrington was practically dragged off of the court. 
 ->JUdgesMaybeIdkAtThisPoint
 ===JUdgesMaybeIdkAtThisPoint===
 // dear dev team, I have no idea if there are any portraits for the other judges, if there is, then include this scene. But if there is not, Skip to the next scene. or the clerk portrait//
@@ -489,11 +489,11 @@ Lord Barrington still glancing towards Elizabeth Chudleigh,
 "...Instead, we should cut off his tongue! To make him never forget this moment"
 # speaker:Narrator # portrait:portrait0 # layout:left
 Many judges nod their heads in agreement. 
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 "Please! Please! Have mercy!"
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
-"Lord Barrington, you had an opportunity to talk, now this the punishment for not doing so!"
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+"Lord Barrington, you had an opportunity to talk, now this is the punishment for not doing so!"
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 "I will! I will talk now! Stop the discussion at once!"
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 "Alright then, let us proceed with the trial!"
@@ -506,7 +506,7 @@ Many judges nod their heads in agreement.
 # speaker:Anna # portrait:portrait1 # layout:left
 "According to my brother, they did!"
 # speaker:Anna # portrait:portrait1 # layout:left
-"If I recall, he mention that dicussed other punishment such as exile, beheading, etc."
+"If I recall, he mentioned that they discussed other punishments such as exile, beheading, etc."
 # speaker:Anna # portrait:portrait1 # layout:left
 "Wow I think this tea is really starting to grow on me!"
 #speaker:Gertrude # portrait:portrait2 # layout:right
@@ -521,42 +521,42 @@ Many judges nod their heads in agreement.
 The judges deliberate quite some time over a punishment for Barrington. At least until he volunteers to re-enter court
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 “I hope you’ve come to your senses.”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right  
+# speaker:Lord Barrington # portrait:portrait15 # layout:right  
 “I...cannot share the details of a lady’s private discussions"
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 "...but with her given approval earlier I realize now I might be able to share the summary of our discussions.”
 # speaker:Mr. Wallace # portrait:portrait10 # layout:right
 “... What can you tell us of her marriage then.”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 “She had revealed to me that she had been married...then-”
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right 
 “To whom?!”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 “Pardon?”
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 “Answer the question, Lord Barrington.”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 “... To Henry, my lord.”
 # speaker:Mr. Wallace # portrait:portrait10 # layout:right
 “... continue.”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 “The Lady, at that time, came to me with news of her pregnancy. Later in their relationship-”
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right 
 “With whom did she consummate the baby with?”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 “Pardon?”
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 “Barrington, you are on thin ice!”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 “... To Henry my lord.”
 # speaker:Mr. Wallace # portrait:portrait10 # layout:right
 “I see, I presume you wish to inform us of her divorce?”
-# speaker:Lord Barrrington # portrait:portrait15 # layout:right 
+# speaker:Lord Barrington # portrait:portrait15 # layout:right 
 “Well, yes I-”
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 “Thank you for your testimony. You are dismissed!”
 # speaker:George # portrait:portrait18 # layout: left
-"Lord Barrington stared at Elizabeth guitifully before leaving. It honestly reminded me of a kicked puppy, Annie! I never seen a man look so sad!"
+"Lord Barrington stared at Elizabeth guiltfully before leaving. It honestly reminded me of a kicked puppy, Annie! I never seen a man look so sad!"
 +[Continue with the trial]->FInallYYYYY
 ===FInallYYYYY===
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
@@ -576,9 +576,9 @@ The judges deliberate quite some time over a punishment for Barrington. At least
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right 
 “Perfect! We are glad that you are present today!”
 # speaker:Mr. Wallace # portrait:portrait10 # layout:right
-“-Are you sure that Eliabeth was married to Augustus by your husband?”
+“-Are you sure that Elizabeth was married to Augustus by your husband?”
 # speaker:Anne Philips # portrait:portrait16 # layout:right 
-“Yes I am definetly sure that my husband married by them.”
+“Yes I am definitely sure that my husband married them.”
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right 
 “How do <b>you</b> know that they were married?”
 # speaker:Anne Philips # portrait:portrait16 # layout:right 
@@ -632,7 +632,6 @@ Anne Philips walks out of the court room, holding her head up high.
 ->Teatreat
 ====Teatreat===
 //Cut back to Anna and Gertrude//
-~eodjingle = 1
 # speaker:Anna # portrait:portrait1 # layout:left
 "Once that days session of trial finished, we met and he was very eager to tell me what had transpired on this day."
 #speaker:Gertrude # portrait:portrait2 # layout:right
@@ -665,5 +664,8 @@ Anne Philips walks out of the court room, holding her head up high.
 ->NextScene
 ===NextScene===
 ~var_reset()
-~scenechange = 99
+~scenechange = 3
 ->DONE
+
+
+

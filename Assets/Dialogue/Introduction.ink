@@ -24,11 +24,11 @@ Anna hears a voice calling out to her, so sweet, like honeysuckle. Her head whip
 ~footsteps_heels = 1
 "Oh goodness! Gertrude! My dear friend, it’s been so long!"
 #speaker:Gertrude # portrait:portrait2 # layout:right
-"I know! My travels across the British Isles have left me wanting my dear friend’s presence! I’ve heard from the grapevine that of this scandal in London that took place and you, darling, were there present to see it all revealed!" 
+"I know! My travels across the British Isles have left me wanting my dear friend’s presence! I’ve heard from the grapevine that of this scandal in London that took place and you, darling, were there <b>present</b> to see it all revealed!" 
 "Please tell me all you saw! Was Elizabeth...THE Elizabeth...who was once the maid of honor of Augusta the Princess of Wales really..."
-Gertrude leans in and begins speaking in hushed tone with emphasis...
+Gertrude leans in and begins speaking in a hushed tone with emphasis...
 "<i><b>...really married to two men and became BOTH the Duchess of Kingston AND Countess of Bristol!!</i></b>"... Anna makes eye contact with Gertrude and a knowing smirk grows on her face...
-"I must admit that I am most curious my dear Anna!"
+"I must admit that I am most curious, my dear Anna!"
 #speaker:Anna Larpent # portrait:portrait1 # layout:left
 "But of course, Gerty, I cannot imagine another friend I would want to share this with...the drama of that courtroom was far more intriguing than e're we ever saw at those courtly balls we first debuted in society!"
 #speaker:Narrator # portrait:portrait0 # layout:right
@@ -51,7 +51,7 @@ Gertrude nods knowingly, she wouldn’t forget her best friend’s tea combinati
 Anna smiles and holds her hand up.
 #speaker:Anna Larpent # portrait:portrait1 # layout:left
 "Alright, my dear Gerty. I shan't keep you waiting. Take your seat and listen closely..."
-Taking a breath Anna composes hereself and looks to Gertrude and embraces her hand across the table giddy with excitement...
+Taking a breath Anna composes herself and looks to Gertrude and embraces her hand across the table giddy with excitement...
 "In this moment Gerty, no chaos ever equelled my head at present and I will venture to tell you this story of our age for which the whole town has talked of nothing else for this past week!"
 +[Continue]
 ~intro_gardenambience = 0
@@ -61,10 +61,10 @@ Taking a breath Anna composes hereself and looks to Gertrude and embraces her ha
 #speaker:Anna Larpent # portrait:portrait1 # layout:left
 "You may wonder how I got the tickets, it was quite lucky to make a connection with Lady Bathurst who had overflow tickets in the Lord High Steward's box in the court...for I did not have a reserved ticket and this was my only way into the room that day!"
 "I had to be up at 5 O'Clock in the morning for the hairdresser to prepare for such an event and then had to meet Lady Bathurst at the Coffee House which adjoins the House of Lords...there we had an elegant breakfast while Lady Bathurst's company of attendees gathered as we waited for the trial to begin."
-"At 10 in the morning we went into the hall for the trial and took our places in the box seats...it was quite a sight - a hall filled with well dressed people all extreamly striking in appearance as we wait for the procession to come into the hall and begin the trial!"
+"At 10 in the morning we went into the hall for the trial and took our places in the box seats...it was quite a sight - a hall filled with well dressed people all extremely striking in appearance as we wait for the procession to come into the hall and begin the trial!"
 "You could feel the anticipation in the room as the trial started...all 36 of us with Lady Bathurst in her box fixated on the door as it opened and the procession commenced!"
 "And so it began, for this was the first day of the trial for when the Duchess of Kingston was tried for Bigamy, April the 15th, the 16th year of the reign of our sovereign King George III, at about eleven in the morning, the procession entered..."
-"Gerty, you must suppose yourself with me in the Hall, imagine it! The procession 'twas an elegant sight indeed! First came the Lord High Steward with 20 gentlemen walking two by two and nor was it an unpleasing sight to see a number of these who we pretty, genteel, and well dressed young men..."
+"Gerty, you must suppose yourself with me in the Hall, imagine it! The procession 'twas an elegant sight indeed! First came the Lord High Steward with 20 gentlemen walking two by two and nor was it an unpleasing sight to see a number of these who were pretty, genteel, and well dressed young men..."
 #speaker:Narrator # portrait:portrait0 # layout:right
 Gertude raises her eyebrows at Anna...
 #speaker:Anna Larpent # portrait:portrait1 # layout:left
@@ -76,9 +76,9 @@ Gertude almost spits out her tea to laugh...
 #speaker:Anna Larpent # portrait:portrait1 # layout:left
 "Then came those of the highest order...walking alone, as he is a Prince of the Blood, with his train borne, was the Duke of Cumberland followed by his herolds dressed for the ceremony in elegant robes with the coat of arms of England..."
 "Once the procession was seated, silence draped the hall and the herold announced in a booming voice calling Elizabeth in saying "We call the prisoner into the court...Elizabeth, calling yourself Duchess Dowager of Kingston to stand for your judgement!"
-"Finally came Elizabeth Chudleigh with her three ladies, all in black gowns. Elizabeth herself in a fine black silk dress with not a speck of white discerned!"
+"Finally came Elizabeth Chudleigh with her three ladies, all in black gowns. Elizabeth herself in a fine black silk dress with not a speck of white discernment!"
 "Elizabeth wore a long black hood which fell on her shoulders exactly as the headdress of Mary Queen  of Scots in the old pictures along with black gloves and a black fan!"
-"She seemed wholly unconcerned, seemingly unaffectedly so about the swirl of scandal surrounding her...she really looked handsome!" 
+"She seemed wholly unconcerned, seemingly unaffectedly so, about the swirl of scandal surrounding her...she really looked handsome!" 
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "Oh Anna you always have a way with words, it is as if I was fortunate enough to be in Lady Bathurst box seeing this drama of our time unvailed before me!"
 #speaker:Anna Larpent # portrait:portrait1 # layout:left
@@ -90,6 +90,5 @@ Gertude almost spits out her tea to laugh...
 ->NextScene
 ===NextScene===
 ~var_reset()
-~scenechange = 2
- 
+~scenechange = 1
 ->DONE
