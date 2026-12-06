@@ -1888,7 +1888,7 @@ GameObject:
   - component: {fileID: 318985744}
   - component: {fileID: 318985743}
   m_Layer: 0
-  m_Name: SceneChangeStart (1)
+  m_Name: SceneChangeStart (EndGame)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1906,8 +1906,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d8b58814a389a8b409c0776c8deaf050, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  sceneID: 6
-  scenechangenum: 99
+  sceneID: 7
+  scenechangenum: 10
 --- !u!4 &318985744
 Transform:
   m_ObjectHideFlags: 0

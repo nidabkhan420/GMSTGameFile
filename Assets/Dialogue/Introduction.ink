@@ -10,6 +10,7 @@ Anna in her own words in a letter to her friend Gertrude explained how the event
 "A month ago I raved about <i>chapeaux plumied</i> (feathered hats) and fine men, I now am in love with nothing but wigs, gowns, and bands; as to Mr. Thurloe (the attorney general), I think or dream of nothing else!"...
 Let us now begin our journey into the high society drama of 1776 London, 250 years after the travails of Elizabeth Cudleigh, the Duchess of Kingston, captured the attention of the capital of the British Empire and a young Anna Larpent...
 +[Continue]->Start
++[Skip]->NextScene
 ===Start===
 #speaker:Narrator # portrait:portrait0 # layout:right
 ~looncall = 1
@@ -90,5 +91,5 @@ Gertude almost spits out her tea to laugh...
 ->NextScene
 ===NextScene===
 ~var_reset()
-~scenechange = 1
+~scenechange = 2
 ->DONE

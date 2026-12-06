@@ -246,7 +246,8 @@ Gertrude looks up at the twinkling of stars. Their talk had gone on for quite a 
 ~footsteps_heels = 1
 Anna and Gertrude hug each other {flirt_yuri >= 25:for quite a long time before parting ways, their hands lingering on each other as the other began walking away.}{flirt_yuri < 20:before walking away.}
 ...
- b  
++[Continue to next day]
+->NextScene
 =====Youjusthatelesbianyuri===
 ~footsteps_heels = 0
 # speaker:Anna # portrait:portrait1 # layout:left
@@ -258,3 +259,7 @@ Anna and Gertrude hug each other before parting ways.
 ~footsteps_heels = 1
 +[Continue to next day]
 ->NextScene
+===NextScene===
+~var_reset()
+~scenechange = 3
+->DONE

@@ -292,7 +292,7 @@ And the two ladies walk off back to their homes, ready to get the night over wit
 ->NextScene
 ===NextScene===
 ~var_reset()
-~scenechange = 3
+~scenechange = 4
 ->DONE
 ===FarestTheeestWellestMySweetSucculentHoneySuckleofaLadySoFineandFareandAlltheInBetweensDontForgetAboutMeNow===
 # speaker:Anna # portrait:portrait1 # layout:left
@@ -361,5 +361,5 @@ The Grand Trial of Bigamy had ended with a whimper, Elizabeth Chudleigh was let 
 ->QuickEnd
 ===QuickEnd==
 ~var_reset()
-~scenechange = 99
+~scenechange = 10
 ->DONE

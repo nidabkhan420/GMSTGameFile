@@ -186,7 +186,7 @@ Anna watches as Gertrude stands up and walks out of the garden, leaving her alon
 The Grand Trial of Bigamy had ended with a whimper, Elizabeth Chudleigh was let free without much of a struggle as the court had decided it was not quite worth it to continue. Elizabeth lived a peaceful and comfortable life in England, without worry.
 ......
 ~var_reset()
-~scenechange = 99
+~scenechange = 10
 ->DONE
 ===TrialTrialTrialAnimalTrial===
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
@@ -664,7 +664,7 @@ Anne Philips walks out of the court room, holding her head up high.
 ->NextScene
 ===NextScene===
 ~var_reset()
-~scenechange = 3
+~scenechange = 6
 ->DONE
 
 
