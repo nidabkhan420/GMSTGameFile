@@ -28,7 +28,9 @@ public class DialogueManager : MonoBehaviour, IDataPersistence
 
     private PlayerControls playerControls;
 
-    private Story currentStory;
+    [HideInInspector] 
+    public Story currentStory;
+
     public bool dialogueIsPlaying { get; private set; }
 
     private bool canContinueToNextLine = false;
