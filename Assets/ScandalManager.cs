@@ -1,6 +1,7 @@
 using UnityEngine;
 using Ink.Runtime;
 using System.Collections;
+using System;
 
 public class ScandalManager : MonoBehaviour
 {
@@ -33,14 +34,16 @@ public class ScandalManager : MonoBehaviour
         story = dialogueManager.currentStory;
         story.ObserveVariable("Scandal", OnScandalChanged);
         isObserving = true;
-        int currentScandal = (int)story.variablesState["Scandal"];
+        // int currentScandal = (int)story.variablesState["Scandal"];
+        int currentScandal = Convert.ToInt32(story.variablesState["Scandal"]);
         UpdateSprite(currentScandal);
         Debug.Log("ScandalManager connected");
     }
 
     private void OnScandalChanged(string variableName, object newValue)
     {
-        int scandal = (int)newValue;
+        //int scandal = (int)newValue;
+        int scandal = Convert.ToInt32(newValue);
         Debug.Log("Scandal updated: " + scandal);
         UpdateSprite(scandal);
     }

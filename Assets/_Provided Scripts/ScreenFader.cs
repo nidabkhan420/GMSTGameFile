@@ -44,8 +44,11 @@ public class ScreenFader : MonoBehaviour
         // Trigger fade-in only after the scene has loaded, with a custom duration (e.g., 10f)
         if ((!isFading && !hasFaded && SceneManager.GetActiveScene().buildIndex == 0) || SceneManager.GetActiveScene().buildIndex != 0)
         {
-            hasFaded = true;
-            StartCoroutine(FadeIn(5f));  // Custom duration on scene load
+            if (fadeImage != null)
+            {
+                hasFaded = true;
+                StartCoroutine(FadeIn(5f));  // Custom duration on scene load
+            }
         }
     }
 

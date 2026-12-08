@@ -773,9 +773,9 @@ MonoBehaviour:
   m_MoveAction: {fileID: -6822899264950516430, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
   m_SubmitAction: {fileID: -6172409201491765264, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
   m_CancelAction: {fileID: 4853879477918060191, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
-  m_LeftClickAction: {fileID: -1668357553684370565, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
-  m_MiddleClickAction: {fileID: -8949178483622617195, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
-  m_RightClickAction: {fileID: -1178087593657921029, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
+  m_LeftClickAction: {fileID: 0}
+  m_MiddleClickAction: {fileID: 0}
+  m_RightClickAction: {fileID: 0}
   m_ScrollWheelAction: {fileID: 1691359497362036526, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
   m_TrackedDevicePositionAction: {fileID: 6894246230255780911, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
   m_TrackedDeviceOrientationAction: {fileID: -9121603568890979846, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
@@ -6177,9 +6177,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   typingSpeed: 0.01
-  loadGlobalsJSON: {fileID: 4900000, guid: 2014cd2f482b7bf4395bb4019b44582e, type: 3}
+  loadGlobalsJSON: {fileID: 4900000, guid: f135ba40522a25544adb03f53ee8ced5, type: 3}
   dialoguePanel: {fileID: 984519158}
-  continueIcon: {fileID: 0}
+  continueIcon: {fileID: 1149171074}
   dialogueText: {fileID: 2076099377}
   displayNameText: {fileID: 51181659}
   portraitAnimator: {fileID: 558907622}
