@@ -863,9 +863,9 @@ MonoBehaviour:
   m_MoveAction: {fileID: -6822899264950516430, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
   m_SubmitAction: {fileID: -6172409201491765264, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
   m_CancelAction: {fileID: 4853879477918060191, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
-  m_LeftClickAction: {fileID: -1668357553684370565, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
-  m_MiddleClickAction: {fileID: -8949178483622617195, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
-  m_RightClickAction: {fileID: -1178087593657921029, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
+  m_LeftClickAction: {fileID: 0}
+  m_MiddleClickAction: {fileID: 0}
+  m_RightClickAction: {fileID: 0}
   m_ScrollWheelAction: {fileID: 1691359497362036526, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
   m_TrackedDevicePositionAction: {fileID: 6894246230255780911, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
   m_TrackedDeviceOrientationAction: {fileID: -9121603568890979846, guid: 790d35cb52b1cdc46a42021a98f299a2, type: 3}
