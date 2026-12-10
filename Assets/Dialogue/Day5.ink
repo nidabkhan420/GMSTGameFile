@@ -240,4 +240,8 @@ Elizabeth Chudleigh leaves the courtroom guilty, yet largely protected from puni
 # speaker:Narrator # portrait:portrait0 # layout:left
 The trial ends, but the question remains: if justice is meant to be equal, why does rank matter so much? 
 Lights fade. 
+->NextScene
+===NextScene===
+~var_reset()
+~scenechange = 10
 ->END 
