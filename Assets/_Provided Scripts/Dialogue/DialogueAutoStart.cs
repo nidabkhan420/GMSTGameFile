@@ -10,6 +10,8 @@ public class DialogueAutoStart : MonoBehaviour
 {
     [SerializeField] private TextAsset inkJSON; // Assign this in the Inspector
 
+    [SerializeField] private string inkStr;
+
     private void Start()
     {
         StartCoroutine(StartDialogueAfterFrames(2));
@@ -24,7 +26,8 @@ public class DialogueAutoStart : MonoBehaviour
 
         if (DialogueManager.GetInstance()!=null && !DialogueManager.GetInstance().dialogueIsPlaying)
         {
-            DialogueManager.GetInstance().EnterDialogueMode(inkJSON);
+            // DialogueManager.GetInstance().EnterDialogueMode(inkJSON);
+            DialogueManager.GetInstance().EnterDialogueMode(inkStr);
         }
     }
 }
