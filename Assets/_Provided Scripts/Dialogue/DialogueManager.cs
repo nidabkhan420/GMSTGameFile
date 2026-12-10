@@ -14,6 +14,12 @@ public class DialogueManager : MonoBehaviour, IDataPersistence
     [Header("Load Globals JSON")]
     [SerializeField] private TextAsset loadGlobalsJSON;
 
+    public TextAsset mainInkJSON;
+
+    [Header("Scandal Manager")]
+    [SerializeField] private GameObject scandalObject;
+    public ScandalManager scandalManager;
+
     [Header("Dialogue UI")]
     [SerializeField] private GameObject dialoguePanel;
     [SerializeField] private GameObject continueIcon;
@@ -28,7 +34,7 @@ public class DialogueManager : MonoBehaviour, IDataPersistence
 
     private PlayerControls playerControls;
 
-    [HideInInspector] 
+    [HideInInspector]
     public Story currentStory;
 
     public bool dialogueIsPlaying { get; private set; }
@@ -42,7 +48,7 @@ public class DialogueManager : MonoBehaviour, IDataPersistence
     private const string SPEAKER_TAG = "speaker";
     private const string PORTRAIT_TAG = "portrait";
     private const string LAYOUT_TAG = "layout";
-   
+
     private DialogueVariables dialogueVariables;
 
     private void Awake()
@@ -55,11 +61,29 @@ public class DialogueManager : MonoBehaviour, IDataPersistence
 
         playerControls = new PlayerControls();
 
+        DontDestroyOnLoad(gameObject);
+        DontDestroyOnLoad(dialoguePanel.transform.parent.gameObject);
+        DontDestroyOnLoad(scandalObject);
+
+        currentStory = new Story(mainInkJSON.text);
+
+        // dialogueVariables.StartListening(currentStory);
+        StartCoroutine(WaitForVariables());
+    }
+
+    private IEnumerator WaitForVariables()
+    {
+        while (dialogueVariables == null)
+        {
+            yield return null;
+        }
+        dialogueVariables.StartListening(currentStory);
     }
     public void LoadData(GameData data)
     {
         // now we can create a new DialogueVariables object that's being initialized based on any loaded data
         dialogueVariables = new DialogueVariables(loadGlobalsJSON, data.globalVariablesStateJson);
+        
     }
 
     public void SaveData(GameData data)
@@ -118,12 +142,29 @@ public class DialogueManager : MonoBehaviour, IDataPersistence
     public void EnterDialogueMode(TextAsset inkJSON)
     {
         currentStory = new Story(inkJSON.text);
+        scandalManager.ConnectToStory(currentStory);
+
         dialogueIsPlaying = true;
         dialoguePanel.SetActive(true);
 
         dialogueVariables.StartListening(currentStory);
 
         // reset portrait, layout, and speaker
+        displayNameText.text = "???";
+        portraitAnimator.Play("default");
+        layoutAnimator.Play("right");
+
+        ContinueStory();
+    }
+
+    public void EnterDialogueMode(string knotName)
+    {
+        currentStory.ChoosePathString(knotName);
+
+        dialogueIsPlaying = true;
+        dialoguePanel.SetActive(true);
+
+        // Reset portrait, layout, and speaker
         displayNameText.text = "???";
         portraitAnimator.Play("default");
         layoutAnimator.Play("right");
@@ -333,6 +374,6 @@ public class DialogueManager : MonoBehaviour, IDataPersistence
         return variableValue;
     }
 
-   
+
 
 }
