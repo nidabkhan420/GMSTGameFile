@@ -16,6 +16,8 @@ public class ChangeSceneInk : MonoBehaviour
     private bool sceneChanging = false;
     private ScreenFader screenFader;
 
+    private int scenechangetrigger = 0;
+
     private void Start()
     {
         screenFader = FindObjectOfType<ScreenFader>(); // Find the ScreenFader in the scene
@@ -40,7 +42,11 @@ public class ChangeSceneInk : MonoBehaviour
         // int scenechangetrigger = ((Ink.Runtime.IntValue)DialogueManager
         //     .GetInstance()
         //     .GetVariableState("scenechange")).value;
-        int scenechangetrigger = ((Ink.Runtime.IntValue)dialogueManager.GetVariableState("scenechange")).value;
+        if (dialogueManager==null)
+        {
+            dialogueManager = FindObjectOfType<DialogueManager>();
+        }
+        scenechangetrigger = ((Ink.Runtime.IntValue)dialogueManager.GetVariableState("scenechange")).value;
         //Debug.Log(scenechangetrigger);
         
         if (scenechangetrigger == scenechangenum)

@@ -1884,7 +1884,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &373834726
 Transform:
   m_ObjectHideFlags: 0
@@ -4598,7 +4598,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1319463260
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6142,7 +6142,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!95 &2144631608
 Animator:
   serializedVersion: 7
@@ -6179,7 +6179,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   typingSpeed: 0.01
   loadGlobalsJSON: {fileID: 4900000, guid: f135ba40522a25544adb03f53ee8ced5, type: 3}
-  mainInkJSON: {fileID: 0}
+  mainInkJSON: {fileID: 4900000, guid: c7adb3f2501616942a7844e30fe13360, type: 3}
   scandalObject: {fileID: 373834725}
   scandalManager: {fileID: 231614152}
   dialoguePanel: {fileID: 984519158}

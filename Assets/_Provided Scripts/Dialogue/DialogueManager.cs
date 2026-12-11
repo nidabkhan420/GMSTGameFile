@@ -53,9 +53,13 @@ public class DialogueManager : MonoBehaviour, IDataPersistence
 
     private void Awake()
     {
-        if (instance != null)
+        if (instance != null && instance != this)
         {
             Debug.LogWarning("Found more than one Dialogue Manager in the scene");
+            Destroy(gameObject);
+            Destroy(dialoguePanel.transform.parent.gameObject);
+            Destroy(scandalObject);
+            return;
         }
         instance = this;
 

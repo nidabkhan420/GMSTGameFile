@@ -27,7 +27,10 @@ public class MainMenu : Menu
     {
         if (!DataPersistenceManager.instance.HasGameData())
         {
-            continueGameButton.interactable = false;
+            if (continueGameButton != null) 
+            {
+                continueGameButton.interactable = false;
+            }
             loadGameButton.interactable = false;
         }
     }
@@ -62,7 +65,10 @@ public class MainMenu : Menu
     private void DisableMenuButtons()
     {
         newGameButton.interactable = false;
-        continueGameButton.interactable = false;
+        if (continueGameButton != null) 
+        {
+            continueGameButton.interactable = false;
+        }
     }
 
     public void ActivateMenu()
