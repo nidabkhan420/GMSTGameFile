@@ -5,9 +5,6 @@ TextureImporter:
   - first:
       213: -4504506830559464353
     second: Hawking_Hare_0
-  - first:
-      213: -7590003213019570360
-    second: Hawking_Hare_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -106,10 +103,10 @@ TextureImporter:
       name: Hawking_Hare_0
       rect:
         serializedVersion: 2
-        x: 214
-        y: 1143
-        width: 89
-        height: 47
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -120,28 +117,6 @@ TextureImporter:
       bones: []
       spriteID: f54be2c47e6cc71c0800000000000000
       internalID: -4504506830559464353
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Hawking_Hare_1
-      rect:
-        serializedVersion: 2
-        x: 245
-        y: 279
-        width: 1373
-        height: 1769
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 84f15e39a44eaa690800000000000000
-      internalID: -7590003213019570360
       vertices: []
       indices: 
       edges: []
@@ -161,7 +136,6 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       Hawking_Hare_0: -4504506830559464353
-      Hawking_Hare_1: -7590003213019570360
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

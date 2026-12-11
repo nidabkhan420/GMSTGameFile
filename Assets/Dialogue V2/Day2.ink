@@ -130,7 +130,7 @@ Whispers penetrated the air as the two men bashed the Ecclesiastical Court witho
 # speaker:Lord Bathurst # portrait:portrait4 # layout:right
 "Silence, Mr. Wallace. While I do acknowledge your argument, we cannot ignore serious accusations simply because the Ecclesiastical Court had examined it. As Mr. Thurloe and Sir Wedderburne have stated, I fully believe in the potential corruption of the Court."
 "Though, for such strong arguments, I hope that <i>you</i> can supply the court with evidence of such a statement and how that may be relevant to this case."
-+[Mr. Wallace looked as if his confidence was fleeing.]
++[Mr. Wallace's confidence was fleeing.]
 ~flirt_yuri = flirt_yuri+5
 ~Scandal = Scandal+7
 ->Sucker
@@ -147,7 +147,7 @@ Whispers penetrated the air as the two men bashed the Ecclesiastical Court witho
 "Just you wait, Gertrude! The court will soon be filled with such tension!"
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "Oh? "
-+[The Court officials have to make a decision.]
++[The Court officials declared recess.]
 ~Scandal = Scandal+5
 ~flirt_yuri = flirt_yuri+2
 ->Recess
@@ -216,7 +216,7 @@ The crowd whisper to each other in scattered murmurs.
 "Yes, apologies, Gertrude. The court was quite drab this day. Though, what happened next was quite peculiar!"
 #speaker:Gertrude # portrait:portrait2 # layout:right
 "Oh?"
-+[The Court officials have to make a decision.]
++[The Court officials called Recess.]
 ~Scandal = Scandal+5
 ->Recess
 ====Recess===
@@ -361,5 +361,6 @@ The Grand Trial of Bigamy had ended with a whimper, Elizabeth Chudleigh was let 
 ->QuickEnd_day2
 ===QuickEnd_day2==
 ~var_reset()
+~Scandal = 0
 ~scenechange = 10
 ->DONE

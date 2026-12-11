@@ -1,6 +1,6 @@
 VAR flirt_yuri = 0
 VAR Scandal = 0
-VAR scenechange = 0 //scene #99 will be the ending screen
+VAR scenechange = 0 //scene #10 will be the ending screen
 VAR likeThurloe = 0
 VAR seenWeather = 0
 

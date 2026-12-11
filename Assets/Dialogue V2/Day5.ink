@@ -1,28 +1,29 @@
 ===Day5===
 ->Begin
 ==Begin==
-Day 5 — Chapter 5: The Final Verdict 
 //[If flirt-yuri high enough] 
 {flirt_yuri >= 50:
 # speaker:Narrator # portrait:portrait0 # layout:left
 It is April 28th, 1776. Anna rushes to the English Courtyard in a hurry. Just the thought of keeping her dear ‘friend’ is making her restless. She bursts into the courtyard, and speeds to the table, 
 # speaker:Anna # portrait:portrait1 # layout:left
-“My apologies my beloved Gertude. I shall not keep you waiting much longer for this grand final day.”  
+“My apologies my beloved Gertrude. I shall not keep you waiting much longer for this grand final day.”  
 - else: 
 //[If flirt-yuri is not high enough] 
 # speaker:Narrator # portrait:portrait0 # layout:left
 It is April 28th, 1776. Anna walks to the English Courtyard. She cannot keep her dear friend waiting any longer. She slips into the courtyard and approaches the table,
 # speaker:Anna # portrait:portrait1 # layout:left
-“My apologies my beloved Gertude. I shall not keep you waiting much longer for this grand final day.”  
+“My apologies my beloved Gertrude. I shall not keep you waiting much longer for this grand final day.”  
 }
 + [Take a seat with Gertrude]-> start
 ==start==
- Gertude hands a tea cup to Anna and begins to pour the New Jersey tea, 
+# speaker:Narrator # portrait:portrait0 # layout:left
+ Gertrude hands a tea cup to Anna and begins to pour the New Jersey tea, 
+ #speaker:Gertrude # portrait:portrait2 # layout:right
 “Oh my beloved Anna, I’ve not been waiting for too long, cease your worries and begin your tale."  
 # speaker:Anna # portrait:portrait1 # layout:left
- "Oh dearest Gertude! Tis the final day of grand Elizabeth Chudleigh’s bigamy trial! Let me recapitulate the previous events from yesterday, not you forget where we last left off."  
+ "Oh dearest Gertrude! Tis the final day of grand Elizabeth Chudleigh’s bigamy trial! Let me recapitulate the previous events from yesterday, not you forget where we last left off."  
  "The prosecution has nearly completed its case, but the court still must determine whether Elizabeth married the Duke of Kingston while still legally married to Augustus Hervey! Her title and reputation are at stake!"  
- "Yet the question remains, my precious Gertude, on if the law applies equally to everyone." 
+ "Yet the question remains, my precious Gertrude, on if the law applies equally to everyone." 
 # speaker:Lord Bathurst # portrait:portrait4 # layout:right
 ~gavelbang = 1
 ~courtroom_theme = 1
@@ -58,26 +59,33 @@ Anne Phillips approaches the witness stand. She is asked about a handwritten let
 # speaker:Mr. Thurlow # portrait:portrait6 # layout:right
 ~paper1 = 1 
 "Mrs. Phillips, do you recognize this handwritten letter?"
-Anne Phillips: "Yes, my lord. I wrote that letter myself for my husband."
+# speaker:Anne Phillips # portrait:portrait19 # layout:right
+"Yes, my lord. I wrote that letter myself for my husband."
 # speaker:Mr. Thurlow # portrait:portrait6 # layout:right
 "And can you explain why you wrote it?" 
-Anne Phillips: I wrote it to make up for the circumstances surrounding his departure from his position. The letter is mine, and I recognize my own writing. 
+# speaker:Anne Phillips # portrait:portrait19 # layout:right
+I wrote it to make up for the circumstances surrounding his departure from his position. The letter is mine, and I recognize my own writing. 
 # speaker:Mr. Thurlow # portrait:portrait6 # layout:right
 "And regarding Elizabeth Chudleigh’s first marriage, can you confirm the evidence you have already provided?" 
-Anne Phillips: I can confirm what I witnessed and what I know. I have spoken truthfully, and I have no reason to change my account. 
+# speaker:Anne Phillips # portrait:portrait19 # layout:right
+I can confirm what I witnessed and what I know. I have spoken truthfully, and I have no reason to change my account. 
 # speaker:Elizabeth # portrait:portrait5 # layout:right
 Mrs. Phillips, do you understand how damaging your testimony may be to my reputation?
 +[Monotone Response]->blunt
 +[Fiery Response]-> wrath
 ==blunt==
-Anne Phillips: I understand the seriousness of this court, Your Grace. But I cannot change what I know simply because it may harm your reputation. 
+# speaker:Anne Phillips # portrait:portrait19 # layout:right
+I understand the seriousness of this court, Your Grace. But I cannot change what I know simply because it may harm your reputation. 
 +[continue] -> court3
 ==wrath==
-Anne Phillips: Your Grace, I truly comprehend the gravity of this court. Yet! I cannot simply change what I witnessed because it may damage your reputation. Facts are facts, Your Grace! Please do not make a mockery of this court because you dare insinuate that reputation is above the truth.
+# speaker:Anne Phillips # portrait:portrait19 # layout:right
+Your Grace, I truly comprehend the gravity of this court. Yet! I cannot simply change what I witnessed because it may damage your reputation. Facts are facts, Your Grace! Please do not make a mockery of this court because you dare insinuate that reputation is above the truth.
 ~crowdchatter_loop = 1 
+# speaker:Narrator # portrait:portrait0 # layout:left
 The court goes wild
 ~gavelbang = 1
-Mr. Bathurst (Lord High Steward): Silence! Silence in this courtroom now! 
+# speaker:Lord Bathurst # portrait:portrait4 # layout:right
+Silence! Silence in this courtroom now! 
 ~Scandal = Scandal + 4
 +[continue] -> court3
  ==court3==
@@ -109,6 +117,7 @@ Elizabeth pauses, then begins speaking about her late husband with increasing em
 # speaker:Elizabeth # portrait:portrait5 # layout:right
 The Duke was my husband, my companion, and the man with whom I would have shared the rest of my life with. His death has left me with such a hole in my heart. My love ripped away like a cruel joke from the heavens. Life has become so lethargic, so dull without him by my side.  Now must I now endure the destruction of my name on top of such a loss?
 ~crowdchatter_loop = 1
+# speaker:Narrator # portrait:portrait0 # layout:left
 Court goes wild
 ~Scandal = Scandal + 4
 +[continue] -> court4
@@ -127,16 +136,18 @@ Anna Larpent has been watching the trial and recording her impressions. She is n
 # speaker:Anna # portrait:portrait1 # layout:left //(aside):
 "And what of Evelyn Meadows? Elizabeth encouraged the Duke’s disagreements with him, did she not? It seems to me that she stood to gain more and more from the Duke’s will as their relationship deteriorated." 
 # speaker:Anna # portrait:portrait1 # layout:left //(aside):
-Don’t you agree, dearest Gertude?
+Don’t you agree, dearest Gertrude?
 +[Agree]-> yuri_up //+ raise flirt yuri lvl]
 +[Disagree] -> yuri_nt
 ==yuri_up==
-Gertude: I do, my beloved friend. I reckon that Elizabeth is using her tears as a way to gain sympathy with the people of the court. In order to get a light sentence!
-Gertude: Please carry on! I am most eager to see where this goes. 
+#speaker:Gertrude # portrait:portrait2 # layout:right
+I do, my beloved friend. I reckon that Elizabeth is using her tears as a way to gain sympathy with the people of the court. In order to get a light sentence!
+Please carry on! I am most eager to see where this goes. 
 +[continue] -> court5
 ==yuri_nt==
-Gertude: I can see where you come from, dear. However, I think there is more that meets the eye. With a case such as this, one must be vigilant to gather all details, even the ones that are not spoken out loud. I do say, I sympathize with Elizabeth, losing a husband is such a tragedy.   
-Gertude: Regardless of my opinion, please carry on.
+#speaker:Gertrude # portrait:portrait2 # layout:right
+I can see where you come from, dear. However, I think there is more that meets the eye. With a case such as this, one must be vigilant to gather all details, even the ones that are not spoken out loud. I do say, I sympathize with Elizabeth, losing a husband is such a tragedy.   
+Regardless of my opinion, please carry on.
 +[continue] -> court5
 ==court5==
 # speaker:Evelyn # portrait:portrait8 # layout:left
@@ -176,19 +187,21 @@ Elizabeth takes a deep breath as tears begin to flow down her cheeks. It seems s
 "Order! Order in the court! Her Grace must allow the proceedings to continue."
 # speaker:Anna # portrait:portrait1 # layout:left (aside): 
 "How can these people sit here unmoved? This woman is breaking down before their very eyes, and yet they watch as though it were a performance upon a stage!" 
-Mrs. Phillips: Perhaps they have heard enough to make up their minds. 
+# speaker:Anne Phillips # portrait:portrait19 # layout:right
+Perhaps they have heard enough to make up their minds. 
 # speaker:Anna # portrait:portrait1 # layout:left 
 "But how can they be so unbothered by such a display of distress?"
 ~crowdchatter_loop = 1
-Woman in the Audience: Distress? I see an actress who has finally realized that the story is no longer going her way. 
-Another Woman in the Audience: Exactly! She performs when it benefits her, and now that the evidence turns against her, she expects us all to pity her. 
+# speaker:Narrator # portrait:portrait0 # layout:left
+A woman in the audience calls out, "Distress? I see an actress who has finally realized that the story is no longer going her way." 
+Another woman chimes in, "Exactly! She performs when it benefits her, and now that the evidence turns against her, she expects us all to pity her." 
 # speaker:Anna # portrait:portrait1 # layout:left
 "It shocks me that women can be so entertained by the suffering of another woman. Have we become so eager to judge one another?" 
 # speaker:Narrator # portrait:portrait0 # layout:left
-{Outburst == 1:
+{Outburst == 1: 
 Elizabeth’s outburst interrupts the courtroom. Anna Larpent is disturbed by the spectators’ reaction, while other women dismiss Elizabeth’s distress as an act. Her emotional display does not change the evidence, and the peers prepare to deliver their verdict. 
 - else: 
- The peers prepare to deliver their verdict. 
+The peers prepare to deliver their verdict. 
  }
 +[The Verdict] -> judgement_time // needs more dialogue for the different outcomes
 ==judgement_time==
@@ -222,15 +235,19 @@ The courtroom begins to empty. Elizabeth gathers her belongings and prepares to 
 ~footsteps_fast = 1 
 # speaker:Evelyn # portrait:portrait8 # layout:left
 "I thought the verdict would change everything. I thought proving her guilty would finally bring consequences." 
-Mrs. Phillips: The verdict established her guilt, but it did not strip her of everything she possessed. 
-Anne Craddock: It seems that a person's position can matter as much as the truth itself. 
+# speaker:Anne Phillips # portrait:portrait19 # layout:right
+The verdict established her guilt, but it did not strip her of everything she possessed. 
+# speaker:Anne Craddock # portrait:portrait20 # layout:left
+It seems that a person's position can matter as much as the truth itself. 
 # speaker:Anna # portrait:portrait1 # layout:left
 "What troubles me most is not simply that she was found guilty. It is that her title seems to shield her from the consequences that another person might face."
 # speaker:Evelyn # portrait:portrait8 # layout:left
 "Then what was the purpose of this trial?" 
 # speaker:Anna # portrait:portrait1 # layout:left
 "Perhaps it revealed more than whether one woman committed bigamy. Perhaps it revealed how differently people are treated depending on their wealth, their reputation, and their place in society." 
-+[Elizabeth pauses at the doorway and turns toward the courtroom.] -> something // something something branch something
+# speaker:Narrator # portrait:portrait0 # layout:left
+Elizabeth pauses at the doorway and turns toward the courtroom.
++[Continue] -> something // something something branch something
 ==something==
 # speaker:Elizabeth # portrait:portrait5 # layout:right
 "They may call me guilty, but they cannot take away the life I built. Society may whisper, and my enemies may celebrate, but I shall not disappear because they wish it." 
@@ -243,5 +260,6 @@ Lights fade.
 ->NextScene
 ===NextScene===
 ~var_reset()
+~Scandal = 0
 ~scenechange = 10
 ->END 

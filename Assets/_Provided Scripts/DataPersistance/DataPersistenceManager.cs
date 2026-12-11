@@ -20,6 +20,18 @@ public class DataPersistenceManager : MonoBehaviour
     [Header("Auto Saving Configuration")]
     [SerializeField] private float autoSaveTimeSeconds = .1f;
 
+    [Header("Scene Visibility Control")]
+    [SerializeField] private GameObject scandalBarObject;
+    [SerializeField] private GameObject dialogueObject;
+
+    private static readonly HashSet<string> HiddenScenes = new HashSet<string>
+    {
+        "End",
+        "Credits",
+        "MainMenu",
+        "Settings"
+    };
+
     private GameData gameData;
     private List<IDataPersistence> dataPersistenceObjects;
     private FileDataHandler dataHandler;
@@ -49,6 +61,8 @@ public class DataPersistenceManager : MonoBehaviour
         this.dataHandler = new FileDataHandler(Application.persistentDataPath, fileName, useEncryption);
 
         InitializeSelectedProfileId();
+        CacheTrackedObjects();
+        UpdateTrackedObjectsVisibility(SceneManager.GetActiveScene().name);
     }
 
     private void OnEnable() 
@@ -63,6 +77,9 @@ public class DataPersistenceManager : MonoBehaviour
 
     public void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        CacheTrackedObjects();
+        UpdateTrackedObjectsVisibility(scene.name);
+
         this.dataPersistenceObjects = FindAllDataPersistenceObjects();
         LoadGame();
 
@@ -83,6 +100,40 @@ public class DataPersistenceManager : MonoBehaviour
         }
         autoSaveCoroutine = StartCoroutine(AutoSave());
     }
+
+    private void CacheTrackedObjects()
+    {
+        if (scandalBarObject != null && dialogueObject != null)
+            return;
+
+        GameObject[] allObjects = Resources.FindObjectsOfTypeAll<GameObject>();
+        foreach (GameObject obj in allObjects)
+        {
+            if (obj == null || !obj.scene.IsValid())
+                continue;
+
+            if (scandalBarObject == null && obj.name == "Scandal Bar")
+                scandalBarObject = obj;
+
+            if (dialogueObject == null && obj.name == "Dialogue")
+                dialogueObject = obj;
+
+            if (scandalBarObject != null && dialogueObject != null)
+                break;
+        }
+    }
+
+    private void UpdateTrackedObjectsVisibility(string sceneName)
+    {
+        bool shouldShow = !HiddenScenes.Contains(sceneName);
+
+        if (scandalBarObject != null && scandalBarObject.activeSelf != shouldShow)
+            scandalBarObject.SetActive(shouldShow);
+
+        if (dialogueObject != null && dialogueObject.activeSelf != shouldShow)
+            dialogueObject.SetActive(shouldShow);
+    }
+
     public void ChangeSelectedProfileId(string newProfileId) 
     {
         // update the profile to use for saving and loading

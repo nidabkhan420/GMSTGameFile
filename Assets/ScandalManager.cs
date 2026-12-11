@@ -1,7 +1,8 @@
-using UnityEngine;
-using Ink.Runtime;
-using System.Collections;
 using System;
+using System.Collections;
+using System.Collections.Generic;
+using Ink.Runtime;
+using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class ScandalManager : MonoBehaviour
@@ -15,18 +16,25 @@ public class ScandalManager : MonoBehaviour
     public Sprite[] scandalSprite;
     private bool isObserving = false;
 
+    private static readonly HashSet<string> HiddenScenes = new HashSet<string>
+    {
+        "End",
+        "Credits",
+        "MainMenu",
+        "Settings"
+    };
+
+    private bool isHiddenInScene = false;
+    private int latestScandal = 0;
+
     private void Start()
     {
-        // SceneManager.sceneLoaded += OnSceneLoaded;
-        if (dialogueManager.currentStory != null)
+        EvaluateSceneVisibility(SceneManager.GetActiveScene().name);
+
+        if (dialogueManager != null && dialogueManager.currentStory != null)
         {
             StartCoroutine(WaitForStory());
         }
-        // story = dialogueManager.currentStory;
-        // story.ObserveVariable("Scandal", OnScandalChanged);
-        // int currentScandal = (int)story.variablesState["Scandal"];
-
-        // UpdateSprite(currentScandal);
     }
 
     public void ConnectToStory(Story newStory)
@@ -49,6 +57,7 @@ public class ScandalManager : MonoBehaviour
             story.variablesState["Scandal"]
         );
 
+        latestScandal = currentScandal;
         UpdateSprite(currentScandal);
 
         Debug.Log("ScandalManager connected to new story, Scandal: " + currentScandal);
@@ -66,42 +75,60 @@ public class ScandalManager : MonoBehaviour
 
     private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
-        // StartCoroutine(WaitForStory());
+        EvaluateSceneVisibility(scene.name);
+    }
+
+    private void EvaluateSceneVisibility(string sceneName)
+    {
+        isHiddenInScene = HiddenScenes.Contains(sceneName);
+
+        if (isHiddenInScene)
+        {
+            StopAllCoroutines();
+            if (spriteRenderer != null)
+                spriteRenderer.enabled = false;
+        }
+        else
+        {
+            if (spriteRenderer != null)
+                spriteRenderer.enabled = true;
+
+            UpdateSprite(latestScandal);
+
+            if (!isObserving && dialogueManager != null)
+            {
+                if (dialogueManager.currentStory != null)
+                    ConnectToStory(dialogueManager.currentStory);
+                else
+                    StartCoroutine(WaitForStory());
+            }
+        }
     }
 
     private IEnumerator WaitForStory()
     {
-        while (dialogueManager.currentStory == null)
+        while (dialogueManager == null || dialogueManager.currentStory == null)
         {
             yield return null;
         }
 
-        story = dialogueManager.currentStory;
-        story.ObserveVariable("Scandal", OnScandalChanged);
-        isObserving = true;
-        // int currentScandal = (int)story.variablesState["Scandal"];
-        int currentScandal = Convert.ToInt32(story.variablesState["Scandal"]);
-        UpdateSprite(currentScandal);
-        Debug.Log("ScandalManager connected");
+        ConnectToStory(dialogueManager.currentStory);
     }
 
     private void OnScandalChanged(string variableName, object newValue)
     {
-        //int scandal = (int)newValue;
         int scandal = Convert.ToInt32(newValue);
+        latestScandal = scandal;
         Debug.Log("Scandal updated: " + scandal);
         UpdateSprite(scandal);
     }
 
-    // private void UpdateSprite(int scandal)
-    // {
-    //     int scandalScaled = (int)scandal / 15;
-    //     spriteRenderer.sprite = scandalSprite[scandalScaled];
-    // }
-
     private void UpdateSprite(int scandal)
     {
-        if (scandalSprite == null || scandalSprite.Length == 0)
+        if (isHiddenInScene)
+            return;
+
+        if (spriteRenderer == null || scandalSprite == null || scandalSprite.Length == 0)
             return;
 
         int scandalScaled = scandal / 15;

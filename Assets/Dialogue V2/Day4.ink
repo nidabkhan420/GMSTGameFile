@@ -35,7 +35,7 @@ Gertrude shakes her head, as though she is waking up.
 "Well nothing can be quite as good as your Jersey tea. Fortunately, from what they spoke of, they are recieving more Jersey tonight. So it should be here for tomorrow!"
 # speaker:Anna # portrait:portrait1 # layout:left
 "Such pleasant news indeed!"
-+[Contiune on]->SmoothRecovery
++[Continue on]->SmoothRecovery
 ====WeridTeaWonderWatCouldHappen===
 # speaker:Anna # portrait:portrait1 # layout:left
 "...It will have to do, for now."
@@ -145,7 +145,7 @@ A <i>normalcy</i> at this point of the trial.
 # speaker:Mr. Thurloe # portrait:portrait6 # layout:right
 "Ha...ha...I will see your Lordships... tomorrow... yes.. tomorrow indeed."
 //Everyone back to regular portraits//
-# speaker:George # portrait:portrait8 # layout:left 
+# speaker:George # portrait:portrait18 # layout:left 
 Mr.Thurloe took off running as though he seen a ghost! Honestly Annie, it was the fastest I have ever seen anyone sprint!
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 "How uncivilized..."
@@ -186,6 +186,7 @@ Anna watches as Gertrude stands up and walks out of the garden, leaving her alon
 The Grand Trial of Bigamy had ended with a whimper, Elizabeth Chudleigh was let free without much of a struggle as the court had decided it was not quite worth it to continue. Elizabeth lived a peaceful and comfortable life in England, without worry.
 ......
 ~var_reset()
+~Scandal = 0
 ~scenechange = 10
 ->DONE
 ===TrialTrialTrialAnimalTrial===
@@ -479,9 +480,9 @@ Lord Barrington still glancing towards Elizabeth Chudleigh,
 ->JUdgesMaybeIdkAtThisPoint
 ===JUdgesMaybeIdkAtThisPoint===
 // dear dev team, I have no idea if there are any portraits for the other judges, if there is, then include this scene. But if there is not, Skip to the next scene. or the clerk portrait//
-# speaker:Random Judge 1 # portrait:portrait19 # layout: right
+# speaker:Random Judge 1 # portrait:portrait8 # layout: right
 "My Lords, this has to be a conspiracy! We must punish him at once!"
-# speaker:Random Judge 2 # portrait:portrait20 # layout: right
+# speaker:Random Judge 2 # portrait:portrait8 # layout: right
 "Yeah! If he does not want to talk, then let's make him never talk again! Let's burn his tongue out!"
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 "Order! Order! Men, we are not savages!"
@@ -562,53 +563,53 @@ The judges deliberate quite some time over a punishment for Barrington. At least
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 "Now before we end the day. We have one final Witness."
 # speaker:George # portrait:portrait18 # layout: left
-"The final witness Anne Philps walks in an elegant gown and takes her place at the stand."
-# speaker:Anne Philips # portrait:portrait16 # layout:right 
+"The final witness Anne Phillips walks in an elegant gown and takes her place at the stand."
+# speaker:Anne Phillips # portrait:portrait16 # layout:right 
 “Good day, everyone.”
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 “Good day, may you please introduce your self”
-# speaker:Anne Philips # portrait:portrait16 # layout:right 
-“Hello, for those who may not know me, my name is Anne Philps.”
+# speaker:Anne Phillips # portrait:portrait16 # layout:right 
+“Hello, for those who may not know me, my name is Anne Phillips.”
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right 
 “...and how do you know Elizabeth?"
-# speaker:Anne Philips # portrait:portrait16 # layout:right 
+# speaker:Anne Phillips # portrait:portrait16 # layout:right 
 “My Husband is the clergyman who married Elizabeth and Augustus.”
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right 
 “Perfect! We are glad that you are present today!”
 # speaker:Mr. Wallace # portrait:portrait10 # layout:right
 “-Are you sure that Elizabeth was married to Augustus by your husband?”
-# speaker:Anne Philips # portrait:portrait16 # layout:right 
+# speaker:Anne Phillips # portrait:portrait16 # layout:right 
 “Yes I am definitely sure that my husband married them.”
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right 
 “How do <b>you</b> know that they were married?”
-# speaker:Anne Philips # portrait:portrait16 # layout:right 
+# speaker:Anne Phillips # portrait:portrait16 # layout:right 
 “Because Elizabeth had traveled to Winchester to obtain the marriage certificate-”
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
 “-Did your husband tell you this?”
-# speaker:Anne Philips # portrait:portrait16 # layout:right 
+# speaker:Anne Phillips # portrait:portrait16 # layout:right 
 “Yes, he did-.”
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right 
 “-Have you seen the marriage certificate?"
-# speaker:Anne Philips # portrait:portrait16 # layout:right 
+# speaker:Anne Phillips # portrait:portrait16 # layout:right 
 ” No I haven't, but my husband mention to me that this couple got married and how Elibeth wanted to get a certificate-”
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right 
 “-So there was a Secret Wedding indeed?”
-# speaker:Anne Philips # portrait:portrait16 # layout:right 
+# speaker:Anne Phillips # portrait:portrait16 # layout:right 
 "I'm not sure if they had a wedding."
-# speaker:Anne Philips # portrait:portrait16 # layout:right 
+# speaker:Anne Phillips # portrait:portrait16 # layout:right 
 "But I am sure that they got a wedding certificate!
 # speaker:Mr. Wallace # portrait:portrait10 # layout:right
 “Ah ha! There was no secret wedding thus how she be a married woman without a wedding.”
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right 
 “ Mr Wallace, a marriage certificate indicates that 2 people are married.”
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
-Thank you, Anne Philips. Do you have anything else you would like the court to know of before we let you go.
-# speaker:Anne Philips # portrait:portrait16 # layout:right 
+Thank you, Anne Phillips. Do you have anything else you would like the court to know of before we let you go.
+# speaker:Anne Phillips # portrait:portrait16 # layout:right 
 “No. I've said all that I know of. Does Mr. Wallace or Mr. Thurlow need anything more from me?”
 # speaker:Mr. Thurloe # portrait:portrait12 # layout:right 
 “No thank you. You have been more than helpful today.”
 # speaker:Narrator # portrait:portrait0 # layout:left
-Anne Philips walks out of the court room, holding her head up high.
+Anne Phillips walks out of the court room, holding her head up high.
 ->FinalWords
 ===FinalWords===
 # speaker:Lord Bathurst # portrait:portrait11 # layout:right
@@ -666,6 +667,3 @@ Anne Philips walks out of the court room, holding her head up high.
 ~var_reset()
 ~scenechange = 6
 ->DONE
-
-
-
