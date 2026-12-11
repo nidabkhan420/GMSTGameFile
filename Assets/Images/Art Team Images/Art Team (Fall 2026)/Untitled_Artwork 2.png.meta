@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 9245e5689ff1ed2419b2d7310b752f4d
+guid: 818610ca5cca6fe4da1f26045782f60d
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7125746968029962105
-    second: Evelyn_Meadows_half_Blink_0
+      213: 7781202394294830402
+    second: Untitled_Artwork 2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,17 +96,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Evelyn_Meadows_half_Blink_0
+      name: Untitled_Artwork 2_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 535
-        height: 532
+        width: 389
+        height: 386
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 97f1eb41d1db3e260800000000000000
-      internalID: 7125746968029962105
+      spriteID: 245cc5dd9526cfb60800000000000000
+      internalID: 7781202394294830402
       vertices: []
       indices: 
       edges: []
@@ -135,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Evelyn_Meadows_half_Blink_0: 7125746968029962105
+      Untitled_Artwork 2_0: 7781202394294830402
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

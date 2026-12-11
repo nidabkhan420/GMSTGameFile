@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using Ink.Runtime;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class ScandalManager : MonoBehaviour
 {
@@ -12,7 +13,8 @@ public class ScandalManager : MonoBehaviour
     private Story story;
 
     [Header("Sprites")]
-    public SpriteRenderer spriteRenderer;
+    public Image image;
+    // public SpriteRenderer spriteRenderer;
     public Sprite[] scandalSprite;
     private bool isObserving = false;
 
@@ -21,7 +23,8 @@ public class ScandalManager : MonoBehaviour
         "End",
         "Credits",
         "MainMenu",
-        "Settings"
+        "Settings",
+        "Intro"
     };
 
     private bool isHiddenInScene = false;
@@ -85,13 +88,21 @@ public class ScandalManager : MonoBehaviour
         if (isHiddenInScene)
         {
             StopAllCoroutines();
-            if (spriteRenderer != null)
-                spriteRenderer.enabled = false;
+            // if (spriteRenderer != null)
+            //     spriteRenderer.enabled = false;
+
+            if (image != null) 
+                this.transform.parent.parent.GetComponent<Canvas>().enabled = false;
+                
         }
         else
         {
-            if (spriteRenderer != null)
-                spriteRenderer.enabled = true;
+            // if (spriteRenderer != null)
+            //     spriteRenderer.enabled = true;
+
+            if (image != null) 
+                this.transform.parent.parent.GetComponent<Canvas>().enabled = true;
+
 
             UpdateSprite(latestScandal);
 
@@ -128,7 +139,10 @@ public class ScandalManager : MonoBehaviour
         if (isHiddenInScene)
             return;
 
-        if (spriteRenderer == null || scandalSprite == null || scandalSprite.Length == 0)
+        // if (spriteRenderer == null || scandalSprite == null || scandalSprite.Length == 0)
+        //     return;
+
+        if (image == null || scandalSprite == null || scandalSprite.Length == 0)
             return;
 
         int scandalScaled = scandal / 15;
@@ -139,7 +153,9 @@ public class ScandalManager : MonoBehaviour
             scandalSprite.Length - 1
         );
 
-        spriteRenderer.sprite = scandalSprite[scandalScaled];
+        // spriteRenderer.sprite = scandalSprite[scandalScaled];
+
+        image.sprite = scandalSprite[scandalScaled];
     }
 
     private void OnDestroy()

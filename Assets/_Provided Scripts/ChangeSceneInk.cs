@@ -18,6 +18,8 @@ public class ChangeSceneInk : MonoBehaviour
     private bool sceneChanging;
     private ScreenFader screenFader;
 
+    private int scenechangetrigger = 0;
+
     private void Start()
     {
         screenFader = FindObjectOfType<ScreenFader>();

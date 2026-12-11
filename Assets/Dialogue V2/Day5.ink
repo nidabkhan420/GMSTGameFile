@@ -35,18 +35,18 @@ It is April 28th, 1776. Anna walks to the English Courtyard. She cannot keep her
 +[Egregious response]
 ->Pride 
 ==Pride==
-# speaker:Evelyn # portrait:portrait8 # layout:left
+# speaker:Evelyn # portrait:portrait21 # layout:left
 "The reputation is not the issue, Your Grace. The law is! You dared to marry my uncle, the Duke of Kingston, while your first marriage remained unresolved." 
 ~Scandal = Scandal + 3
 +[Continue]->Court2
 ==Humble==
-# speaker:Evelyn # portrait:portrait8 # layout:left
+# speaker:Evelyn # portrait:portrait21 # layout:left
 "The reputation is not the issue, Your Grace. The law is, you married my uncle, the Duke of Kingston, while your first marriage remained unresolved." 
 +[Continue]->Court2
 ==Court2==
 # speaker:Elizabeth # portrait:portrait5 # layout:right
 You speak of justice, Mrs. Meadows, yet your interest in this trial is hardly a secret. You seek the inheritance you were denied. 
-# speaker:Evelyn # portrait:portrait8 # layout:left
+# speaker:Evelyn # portrait:portrait21 # layout:left
 I seek the truth. If you are found guilty, the court will finally expose the circumstances surrounding your marriages. 
 # speaker:Narrator # portrait:portrait0 # layout:left
 Evelyn Meadows hopes to challenge Elizabeth’s claim to the Duke’s estate. As the final day begins, the prosecution continues presenting evidence, while Elizabeth struggles to maintain control of her public image.
@@ -150,11 +150,11 @@ I can see where you come from, dear. However, I think there is more that meets t
 Regardless of my opinion, please carry on.
 +[continue] -> court5
 ==court5==
-# speaker:Evelyn # portrait:portrait8 # layout:left
+# speaker:Evelyn # portrait:portrait21 # layout:left
 "Your Grace, you speak as though everyone in this courtroom wishes you harm. Yet you cannot deny that your relationship with my uncle affected his decisions concerning his estate."
 # speaker:Elizabeth # portrait:portrait5 # layout:right
 "I will not be held responsible for every disagreement between a husband and his family. Mr. Meadows has his own reasons for wishing to see me condemned." 
-# speaker:Evelyn # portrait:portrait8 # layout:left
+# speaker:Evelyn # portrait:portrait21 # layout:left
 "And you have your own reasons for wishing the court to look away from the evidence."
 # speaker:Elizabeth # portrait:portrait5 # layout:right
 "I ask only that the court judge me fairly!" 
@@ -211,7 +211,7 @@ The courtroom falls silent. The peers have considered the evidence, including th
 "The peers have considered the evidence presented before this court. The question is whether Elizabeth Chudleigh committed bigamy by marrying the Duke of Kingston while her marriage to Augustus Hervey remained legally valid." 
 # speaker:Narrator # portrait:portrait0 # layout:left
 The peers deliver their judgment. Elizabeth is found guilty. One peer qualifies his judgment by indicating that the offense was committed erroneously, rather than intentionally. 
-# speaker:Evelyn # portrait:portrait8 # layout:left
+# speaker:Evelyn # portrait:portrait21 # layout:left
 "Then the truth has prevailed. Elizabeth Chudleigh has been found guilty."
 # speaker:Elizabeth # portrait:portrait5 # layout:right
 "Guilty? After everything I have said? I pleaded for my honor and innocence, yet you have condemned me!" 
@@ -223,7 +223,7 @@ The peers deliver their judgment. Elizabeth is found guilty. One peer qualifies 
 Even after the guilty verdict, Elizabeth invokes her aristocratic status. Rather than face the harsh consequences that might be expected, she appeals to the privileges associated with her rank.
 # speaker:Lord Bathurst # portrait:portrait4 # layout:right
 "Your plea of peerage is admitted. You may be discharged upon payment of the required fees. You are warned that any future felony may carry more severe consequences." 
-# speaker:Evelyn # portrait:portrait8 # layout:left
+# speaker:Evelyn # portrait:portrait21 # layout:left
 "Guilty, yet she walks away with her title and her freedom. What justice is this?" 
 # speaker:Elizabeth # portrait:portrait5 # layout:right
 "The court has spoken. I shall leave with my dignity and my title intact." 
@@ -233,7 +233,7 @@ Elizabeth has been found guilty, but the consequences are surprisingly limited. 
 ==Outcome_history==
 The courtroom begins to empty. Elizabeth gathers her belongings and prepares to leave. Evelyn remains behind, frustrated by the outcome. Anna Larpent watches Elizabeth depart. 
 ~footsteps_fast = 1 
-# speaker:Evelyn # portrait:portrait8 # layout:left
+# speaker:Evelyn # portrait:portrait21 # layout:left
 "I thought the verdict would change everything. I thought proving her guilty would finally bring consequences." 
 # speaker:Anne Phillips # portrait:portrait19 # layout:right
 The verdict established her guilt, but it did not strip her of everything she possessed. 
@@ -241,7 +241,7 @@ The verdict established her guilt, but it did not strip her of everything she po
 It seems that a person's position can matter as much as the truth itself. 
 # speaker:Anna # portrait:portrait1 # layout:left
 "What troubles me most is not simply that she was found guilty. It is that her title seems to shield her from the consequences that another person might face."
-# speaker:Evelyn # portrait:portrait8 # layout:left
+# speaker:Evelyn # portrait:portrait21 # layout:left
 "Then what was the purpose of this trial?" 
 # speaker:Anna # portrait:portrait1 # layout:left
 "Perhaps it revealed more than whether one woman committed bigamy. Perhaps it revealed how differently people are treated depending on their wealth, their reputation, and their place in society." 
