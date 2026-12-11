@@ -28,12 +28,12 @@ Gertude laughs having had her own encounters with Madame Adingdon...
 ~flirt_yuri = flirt_yuri+3
 ~Scandal = Scandal + 7
 ~footsteps_heels = 1
-->FireWriting
+->Meh
 +[Positive Description]
 ~flirt_yuri = flirt_yuri-2
 ~Scandal = Scandal+2
 ~footsteps_heels = 1
-->Meh
+->FireWriting
 ====FireWriting===
 # speaker:Anna # portrait:portrait1 # layout:left
 "As a defiant specter draped in black she took her central place in the hall. Through her composed demeanor, a solitary beacon of innocence, she stood as an indictment of the hypocrisy of high society...where if she was but a man such vindictive tribunals would be cast aside!"

@@ -8,6 +8,7 @@ public class SaveSlotsMenu : Menu
 {
     [Header("Menu Navigation")]
     [SerializeField] private MainMenu mainMenu;
+    [SerializeField] private GameObject menuRoot; // Optional: assign if SaveSlotsMenu is not on the root panel
 
     [Header("Menu Buttons")]
     [SerializeField] private Button backButton;
@@ -19,9 +20,23 @@ public class SaveSlotsMenu : Menu
 
     private bool isLoadingGame = false;
 
+    private GameObject MenuTarget => menuRoot != null ? menuRoot : this.gameObject;
+
     private void Awake()
     {
-        saveSlots = this.GetComponentsInChildren<SaveSlot>();
+        saveSlots = this.GetComponentsInChildren<SaveSlot>(true);
+    }
+
+    private void OnEnable()
+    {
+        if (backButton != null)
+            backButton.onClick.AddListener(OnBackClicked);
+    }
+
+    private void OnDisable()
+    {
+        if (backButton != null)
+            backButton.onClick.RemoveListener(OnBackClicked);
     }
 
     public void OnSaveSlotClicked(SaveSlot saveSlot)
@@ -117,14 +132,20 @@ public class SaveSlotsMenu : Menu
 
     public void OnBackClicked()
     {
-        mainMenu.ActivateMenu();
         this.DeactivateMenu();
+
+        if (mainMenu != null)
+            mainMenu.ActivateMenu();
+        else
+            Debug.LogWarning("SaveSlotsMenu: mainMenu reference is not assigned.");
     }
 
     public void ActivateMenu(bool isLoadingGame)
     {
         // set this menu to be active
-        this.gameObject.SetActive(true);
+        MenuTarget.SetActive(true);
+        if (MenuTarget != this.gameObject)
+            this.gameObject.SetActive(true);
 
         // set mode
         this.isLoadingGame = isLoadingGame;
@@ -133,10 +154,11 @@ public class SaveSlotsMenu : Menu
         Dictionary<string, GameData> profilesGameData = DataPersistenceManager.instance.GetAllProfilesGameData();
 
         // ensure the back button is enabled when we activate the menu
-        backButton.interactable = true;
+        if (backButton != null)
+            backButton.interactable = true;
 
         // loop through each save slot in the UI and set the content appropriately
-        GameObject firstSelected = backButton.gameObject;
+        GameObject firstSelected = backButton != null ? backButton.gameObject : null;
         foreach (SaveSlot saveSlot in saveSlots)
         {
             GameData profileData = null;
@@ -149,7 +171,7 @@ public class SaveSlotsMenu : Menu
             else
             {
                 saveSlot.SetInteractable(true);
-                if (firstSelected.Equals(backButton.gameObject))
+                if (firstSelected == null || (backButton != null && firstSelected.Equals(backButton.gameObject)))
                 {
                     firstSelected = saveSlot.gameObject;
                 }
@@ -157,13 +179,19 @@ public class SaveSlotsMenu : Menu
         }
 
         // set the first selected button
-        Button firstSelectedButton = firstSelected.GetComponent<Button>();
-        this.SetFirstSelected(firstSelectedButton);
+        if (firstSelected != null)
+        {
+            Button firstSelectedButton = firstSelected.GetComponent<Button>();
+            this.SetFirstSelected(firstSelectedButton);
+        }
     }
 
     public void DeactivateMenu()
     {
-        this.gameObject.SetActive(false);
+        if (MenuTarget != this.gameObject)
+            this.gameObject.SetActive(false);
+
+        MenuTarget.SetActive(false);
     }
 
     private void DisableMenuButtons()
@@ -172,6 +200,7 @@ public class SaveSlotsMenu : Menu
         {
             saveSlot.SetInteractable(false);
         }
-        backButton.interactable = false;
+        if (backButton != null)
+            backButton.interactable = false;
     }
 }

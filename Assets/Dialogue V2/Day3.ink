@@ -248,5 +248,6 @@ The Grand Trial of Bigamy had ended with a whimper, Elizabeth Chudleigh was let 
 ->QuickEnd
 ===QuickEnd==
 ~var_reset()
+~Scandal = 0
 ~scenechange = 10
 ->DONE

@@ -374,6 +374,15 @@ public class DialogueManager : MonoBehaviour, IDataPersistence
         return variableValue;
     }
 
+    public void CloseDialogueForSceneChange()
+    {
+        // Stop active dialogue state, coroutines, or typewriter effects here
+        // Example:
+        // isDialogueActive = false;
+        // StopAllCoroutines();
 
+        if (dialoguePanel != null)
+            dialoguePanel.SetActive(false);
+    }
 
 }
