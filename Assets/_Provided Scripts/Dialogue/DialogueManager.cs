@@ -67,7 +67,7 @@ public class DialogueManager : MonoBehaviour, IDataPersistence
 
         DontDestroyOnLoad(gameObject);
         DontDestroyOnLoad(dialoguePanel.transform.parent.gameObject);
-        DontDestroyOnLoad(scandalObject);
+        DontDestroyOnLoad(scandalObject.transform.parent);
 
         currentStory = new Story(mainInkJSON.text);
 
